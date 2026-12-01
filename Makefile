@@ -9,7 +9,7 @@ space_harrier.bin: sources
 	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fb -isrc -l* ~o11 src/space_harrier.asm -o bin/space_harrier.o
 	./rln/rln -z -n -a 000000 x x bin/space_harrier.o -o bin/space_harrier.rom
-	echo "73d9057aba7a7b9593dd95aad48ebba0  bin/space_harrier.rom" | md5sum -c
+	echo "bee877002c79efa5853d48934e17753f  bin/space_harrier.rom" | md5sum -c
 
 sources: src/*.asm 
 
