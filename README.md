@@ -25,7 +25,7 @@ Next run the following commands to enter the Space Harrier repository and downoa
 
 ```sh
 cd space_harrier
-git clone git@github.com:mwenge/rmac_space_harrier.git
+git clone https://github.com/mwenge/rmac_space_harrier.git rmac
 git clone http://tiddly.mooo.com:5000/rln/rln.git
 ```
 
@@ -47,10 +47,14 @@ make
 ```
 
 ### Play Space Harrier
+Install mame:
+```sh
+sudo apt install mame
+```
 
 To play the game:
 ```sh
-mame -sound none -window -rompath roms -skip_gameinfo sharrier
+mame -window -rompath roms -skip_gameinfo sharrier
 
 ```
 

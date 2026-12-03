@@ -8,6 +8,8 @@ all: cpu_roms sprite_roms
 space_harrier.rom: sources 
 	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fb -isrc -l* ~o11 src/space_harrier.asm -o bin/space_harrier.o
+	./rln/rln -z -n -a 000000 x x bin/space_harrier.o -o bin/space_harrier.rom
+	echo "bee877002c79efa5853d48934e17753f  bin/space_harrier.rom" | md5sum -c
 	./rmac/rmac -fr -isrc src/sprite_bank_0.asm -o bin/sprite_bank_0.rom
 	./rmac/rmac -fr -isrc src/sprite_bank_1.asm -o bin/sprite_bank_1.rom
 	./rmac/rmac -fr -isrc src/sprite_bank_2.asm -o bin/sprite_bank_2.rom
@@ -16,8 +18,6 @@ space_harrier.rom: sources
 	./rmac/rmac -fr -isrc src/sprite_bank_5.asm -o bin/sprite_bank_5.rom
 	./rmac/rmac -fr -isrc src/sprite_bank_6.asm -o bin/sprite_bank_6.rom
 	./rmac/rmac -fr -isrc src/sprite_bank_7.asm -o bin/sprite_bank_7.rom
-	./rln/rln -z -n -a 000000 x x bin/space_harrier.o -o bin/space_harrier.rom
-	echo "bee877002c79efa5853d48934e17753f  bin/space_harrier.rom" | md5sum -c
 
 sources: src/*.asm 
 
