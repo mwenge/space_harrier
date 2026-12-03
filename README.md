@@ -46,3 +46,11 @@ To build the game:
 make 
 ```
 
+### Play Space Harrier
+
+To play the game:
+```sh
+mame -sound none -window -rompath roms -skip_gameinfo sharrier
+
+```
+

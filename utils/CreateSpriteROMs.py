@@ -15,5 +15,5 @@ rom_list = rom_list_string.split(',')
 
 rom_bytes = open(in_rom,'rb').read()
 for offset,rom_name in enumerate(rom_list):
-    open("roms/" + rom_name,'wb').write(rom_bytes[offset::4])
+    open(out_dir + rom_name,'wb').write(rom_bytes[offset::4])
 
