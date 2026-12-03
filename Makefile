@@ -3,19 +3,80 @@
 BIN_DIR=bin
 ROM_DIR=roms
 
-all: clean roms
+all: clean cpu_roms sprite_roms
 
-space_harrier.bin: sources 
+space_harrier.rom: sources 
 	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fb -isrc -l* ~o11 src/space_harrier.asm -o bin/space_harrier.o
+	./rmac/rmac -fr -isrc src/sprite_bank_0.asm -o bin/sprite_bank_0.rom
+	./rmac/rmac -fr -isrc src/sprite_bank_1.asm -o bin/sprite_bank_1.rom
+	./rmac/rmac -fr -isrc src/sprite_bank_2.asm -o bin/sprite_bank_2.rom
+	./rmac/rmac -fr -isrc src/sprite_bank_3.asm -o bin/sprite_bank_3.rom
+	./rmac/rmac -fr -isrc src/sprite_bank_4.asm -o bin/sprite_bank_4.rom
+	./rmac/rmac -fr -isrc src/sprite_bank_5.asm -o bin/sprite_bank_5.rom
+	./rmac/rmac -fr -isrc src/sprite_bank_6.asm -o bin/sprite_bank_6.rom
+	./rmac/rmac -fr -isrc src/sprite_bank_7.asm -o bin/sprite_bank_7.rom
 	./rln/rln -z -n -a 000000 x x bin/space_harrier.o -o bin/space_harrier.rom
 	echo "bee877002c79efa5853d48934e17753f  bin/space_harrier.rom" | md5sum -c
 
 sources: src/*.asm 
 
-roms: space_harrier.bin
+cpu_roms: space_harrier.rom
 	$(shell mkdir -p $(ROM_DIR))
-	./utils/CreateROMs.py bin/space_harrier.rom roms
+	./utils/CreateCPUROMs.py bin/space_harrier.rom roms
+	echo "4b96bf436189c526c33a313f15bca297  roms/epr-7188a.ic97" | md5sum -c
+	echo "5bc2d5bcf105d9c464e6d383be21dd07  roms/epr-7184a.ic84" | md5sum -c
+	echo "dc391af7968c29326d0636a8a90aa266  roms/epr-7189.ic98" | md5sum -c
+	echo "139de7e3f4287e3f4c59080f60658f8b  roms/epr-7185.ic85" | md5sum -c
+	echo "26e4ce6cc752765969fb9b16fea19fb0  roms/epr-7190.ic99" | md5sum -c
+	echo "a0d0b582f5cae31fe48d0f172e75a3fe  roms/epr-7186.ic86" | md5sum -c
+	echo "398a42e5ec2ee87b10daa517922b177c  roms/epr-7191.ic100" | md5sum -c
+	echo "fb5e63a1dee5a85208cd208e0f30c80e  roms/epr-7187.ic87" | md5sum -c
+
+sprite_roms: space_harrier.rom
+	$(shell mkdir -p $(ROM_DIR))
+	./utils/CreateSpriteROMs.py bin/sprite_bank_0.rom roms/ epr-7230.ic36,epr-7222.ic28,epr-7214.ic18,epr-7206.ic8 
+	echo "87bd8bb8a1463ffb2b56457d40e2f655  roms/epr-7230.ic36" | md5sum -c
+	echo "b5ebbd7b14a4904c14e67166590e0c01  roms/epr-7222.ic28" | md5sum -c
+	echo "37956b5ae77a5040a94c0d03b491d983  roms/epr-7214.ic18" | md5sum -c
+	echo "836a3776048852fa75c16440ee3176d8  roms/epr-7206.ic8" | md5sum -c
+	./utils/CreateSpriteROMs.py bin/sprite_bank_1.rom roms/ epr-7229.ic35,epr-7221.ic27,epr-7213.ic17,epr-7205.ic7
+	echo "203ae5f8d44f6684a8d131963ebcd1cb  roms/epr-7229.ic35" | md5sum -c
+	echo "14e34eed2098b8920aa62b8246fb4219  roms/epr-7221.ic27" | md5sum -c
+	echo "01702fb378f2a4e909a85c51398fd78f  roms/epr-7213.ic17" | md5sum -c
+	echo "9a76c93fb1054c0a7ec38a433820bd30  roms/epr-7205.ic7" | md5sum -c
+	./utils/CreateSpriteROMs.py bin/sprite_bank_2.rom roms/ epr-7228.ic34,epr-7220.ic26,epr-7212.ic16,epr-7204.ic6
+	echo "65a65b7edfeb5d6e980e88848db6de74  roms/epr-7228.ic34" | md5sum -c
+	echo "3da3ce9e7fad22929c6cb9eab0376f6c  roms/epr-7220.ic26" | md5sum -c
+	echo "4a617034d8623455a998773a058374c0  roms/epr-7212.ic16" | md5sum -c
+	echo "ee07377c6ceba8184999dbda4c3fe8fc  roms/epr-7204.ic6" | md5sum -c
+	./utils/CreateSpriteROMs.py bin/sprite_bank_3.rom roms/ epr-7227.ic33,epr-7219.ic25,epr-7211.ic15,epr-7203.ic5
+	echo "c403a82f442d063b21f4d9ffd0e985ad  roms/epr-7227.ic33" | md5sum -c
+	echo "6c3b59be21d4f537c3549389c8058afc  roms/epr-7219.ic25" | md5sum -c
+	echo "aa7ecc4e5acd1b9ba8c223164b1fc921  roms/epr-7211.ic15" | md5sum -c
+	echo "509f509344391ce1af22926cdcafef33  roms/epr-7203.ic5" | md5sum -c
+	./utils/CreateSpriteROMs.py bin/sprite_bank_4.rom roms/ epr-7226.ic32,epr-7218.ic24,epr-7210.ic14,epr-7202.ic4
+	echo "df03c174c02727f3994da329c1e0984b  roms/epr-7226.ic32" | md5sum -c
+	echo "2576a539bbaf93effed3da1122955c99  roms/epr-7218.ic24" | md5sum -c
+	echo "fcaf3a11e4cf64a3c77d44c08db65289  roms/epr-7210.ic14" | md5sum -c
+	echo "eedf4c126b0f5eebb561d014c59fe557  roms/epr-7202.ic4" | md5sum -c
+	./utils/CreateSpriteROMs.py bin/sprite_bank_5.rom roms/ epr-7225.ic31,epr-7217.ic23,epr-7209.ic13,epr-7201.ic3
+	echo "42027afd146e9bee872f3b96590bbe42  roms/epr-7225.ic31" | md5sum -c
+	echo "aa898e56d72e350de99c72599fd56ae2  roms/epr-7217.ic23" | md5sum -c
+	echo "614b4369ba2f6614e90dde88bd95f850  roms/epr-7209.ic13" | md5sum -c
+	echo "cd8a5cde88c2992dfcc062c98a85c00e  roms/epr-7201.ic3" | md5sum -c
+	./utils/CreateSpriteROMs.py bin/sprite_bank_6.rom roms/ epr-7224.ic30,epr-7216.ic22,epr-7208.ic12,epr-7200.ic2
+	echo "545c1813fb27c137cf3c43acc10d63e9  roms/epr-7224.ic30" | md5sum -c
+	echo "6a4d9105200e82294991cd6d8894fedf  roms/epr-7216.ic22" | md5sum -c
+	echo "2fde93d1b6eb527dc95ccc9d1ba121b0  roms/epr-7208.ic12" | md5sum -c
+	echo "4489bae9288104f1c201d6e65ebb8dc1  roms/epr-7200.ic2" | md5sum -c
+	./utils/CreateSpriteROMs.py bin/sprite_bank_7.rom roms/ epr-7223.ic29,epr-7215.ic21,epr-7207.ic11,epr-7199.ic1
+	echo "ebac173f0c9e342a36f9d45e77d6121c  roms/epr-7223.ic29" | md5sum -c
+	echo "880e2f13373d3ec0f1ef45fd1b5fa8cf  roms/epr-7215.ic21" | md5sum -c
+	echo "a812a65ce5019ef22294fd4f08e8fe13  roms/epr-7207.ic11" | md5sum -c
+	echo "5be9c1f32e2ade9b4733f901bce7e1cd  roms/epr-7199.ic1" | md5sum -c
+
+
 
 clean:
 	-rm bin/*.o

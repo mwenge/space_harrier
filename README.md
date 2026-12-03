@@ -24,7 +24,7 @@ git clone https://github.com/mwenge/space_harrier.git
 Next run the following commands to enter the Space Harrier repository and downoad the assembler toolchain:
 
 ```sh
-cd tempest2k
+cd space_harrier
 git clone git@github.com:mwenge/rmac_space_harrier.git
 git clone http://tiddly.mooo.com:5000/rln/rln.git
 ```
