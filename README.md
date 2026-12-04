@@ -9,7 +9,7 @@ The source code can be compiled into ROMs that you can run in mame.
 
 ### Build Requirements
 ```sh
-sudo apt install build-essentials wine python3
+sudo apt install build-essentials wine python3 as31
 ```
 
 ### Build the assembler toolchain

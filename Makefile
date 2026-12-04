@@ -3,7 +3,7 @@
 BIN_DIR=bin
 ROM_DIR=roms/sharrier
 
-all: cpu_roms subcpu_roms sprite_roms soundcpu_roms
+all: cpu_roms subcpu_roms sprite_roms soundcpu_roms mcu.rom
 
 space_harrier.rom: sources 
 	$(shell mkdir -p $(BIN_DIR))
@@ -32,6 +32,11 @@ soundcpu.rom: sources
 	$(shell mkdir -p $(BIN_DIR))
 	./zasm/zasm src/soundcpu.asm bin/
 	echo "6283c4a1f66c0ea51985d2aa4b10fb94  bin/soundcpu.rom" | md5sum -c
+
+mcu.rom: sources 
+	$(shell mkdir -p $(BIN_DIR))
+	as31 -Fbin -Oroms/sharrier/315-5163a.ic32 src/mcu.asm
+	echo "4007f9ca79e697d1b3990a2c7697156c  roms/sharrier/315-5163a.ic32" | md5sum -c
 
 sources: src/*.asm 
 
@@ -151,3 +156,4 @@ clean:
 	-rm roms/sharrier/epr-7183.ic67
 	-rm roms/sharrier/epr-7234.ic73
 	-rm roms/sharrier/epr-7233.ic72
+	-rm roms/sharrier/315-5163a.ic32
