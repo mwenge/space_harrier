@@ -26,8 +26,9 @@ Next run the following commands to enter the Space Harrier repository and downoa
 
 ```sh
 cd space_harrier
-git clone https://github.com/mwenge/rmac_space_harrier.git rmac
-git clone http://tiddly.mooo.com:5000/rln/rln.git
+git clone https://github.com/mwenge/rmac_space_harrier.git rmac  # Modified for space harrier assembler quirks
+git clone http://tiddly.mooo.com:5000/rln/rln.git  # Linker
+git clone https://github.com/Megatokio/zasm.git    # Z80 assembler for sound cpu
 ```
 
 Now you can build the toolchain, as follows:
@@ -37,6 +38,8 @@ cd rmac
 make
 cd ../rln
 make 
+cd ../zasm
+make
 cd ..
 ```
 

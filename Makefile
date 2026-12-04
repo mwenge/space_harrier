@@ -3,7 +3,7 @@
 BIN_DIR=bin
 ROM_DIR=roms/sharrier
 
-all: cpu_roms subcpu_roms sprite_roms
+all: cpu_roms subcpu_roms sprite_roms soundcpu_roms
 
 space_harrier.rom: sources 
 	$(shell mkdir -p $(BIN_DIR))
@@ -28,13 +28,12 @@ space_harrier_subcpu.rom: sources
 	./rln/rln -z -n -a 000000 x x bin/space_harrier_subcpu.o -o bin/space_harrier_subcpu.rom
 	echo "2013ac06729e0c3fc601953e621eb21d  bin/space_harrier_subcpu.rom" | md5sum -c
 
-sources: src/*.asm 
+soundcpu.rom: sources 
+	$(shell mkdir -p $(BIN_DIR))
+	./zasm/zasm src/soundcpu.asm bin/
+	echo "6283c4a1f66c0ea51985d2aa4b10fb94  bin/soundcpu.rom" | md5sum -c
 
-subcpu_roms: space_harrier_subcpu.rom
-	$(shell mkdir -p $(ROM_DIR))
-	./utils/CreateSubCPUROMs.py bin/space_harrier_subcpu.rom roms/sharrier/ epr-7182.ic54,epr-7183.ic67
-	echo "32555a2a519655b847e0983900b50754  roms/sharrier/epr-7182.ic54" | md5sum -c
-	echo "2627c4b69b0c1e051bb1147ef636f024  roms/sharrier/epr-7183.ic67" | md5sum -c
+sources: src/*.asm 
 
 cpu_roms: space_harrier.rom
 	$(shell mkdir -p $(ROM_DIR))
@@ -47,6 +46,18 @@ cpu_roms: space_harrier.rom
 	echo "a0d0b582f5cae31fe48d0f172e75a3fe  roms/sharrier/epr-7186.ic86" | md5sum -c
 	echo "398a42e5ec2ee87b10daa517922b177c  roms/sharrier/epr-7191.ic100" | md5sum -c
 	echo "fb5e63a1dee5a85208cd208e0f30c80e  roms/sharrier/epr-7187.ic87" | md5sum -c
+
+subcpu_roms: space_harrier_subcpu.rom
+	$(shell mkdir -p $(ROM_DIR))
+	./utils/CreateSubCPUROMs.py bin/space_harrier_subcpu.rom roms/sharrier/ epr-7182.ic54,epr-7183.ic67
+	echo "32555a2a519655b847e0983900b50754  roms/sharrier/epr-7182.ic54" | md5sum -c
+	echo "2627c4b69b0c1e051bb1147ef636f024  roms/sharrier/epr-7183.ic67" | md5sum -c
+
+soundcpu_roms: soundcpu.rom
+	$(shell mkdir -p $(ROM_DIR))
+	./utils/CreateSoundCPUROMs.py bin/soundcpu.rom roms/sharrier/ epr-7234.ic73,epr-7233.ic72
+	echo "189d37abea6f1a5d70bb54cadd23a788  roms/sharrier/epr-7234.ic73" | md5sum -c
+	echo "59fc82f0a16617b669fae739ec5d7c96  roms/sharrier/epr-7233.ic72" | md5sum -c
 
 sprite_roms: sprite_banks
 	$(shell mkdir -p $(ROM_DIR))
@@ -138,3 +149,5 @@ clean:
 	-rm roms/sharrier/epr-7199.ic1
 	-rm roms/sharrier/epr-7182.ic54
 	-rm roms/sharrier/epr-7183.ic67
+	-rm roms/sharrier/epr-7234.ic73
+	-rm roms/sharrier/epr-7233.ic72
