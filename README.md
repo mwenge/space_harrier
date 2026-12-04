@@ -1,8 +1,9 @@
 # Space Harrier by Yu Suzuki
 
-This is the source code for Space Harrier by Yu Suzuki.
+This is the disassembled source code for Space Harrier by Yu Suzuki. It was reverse-engineered from the
+games original ROM binaries.
 
-The source code can be compiled into an executable that you can run in mame.
+The source code can be compiled into ROMs that you can run in mame.
 
 ## Build Instructions
 

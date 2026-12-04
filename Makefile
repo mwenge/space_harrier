@@ -3,13 +3,16 @@
 BIN_DIR=bin
 ROM_DIR=roms/sharrier
 
-all: cpu_roms sprite_roms
+all: cpu_roms subcpu_roms sprite_roms
 
 space_harrier.rom: sources 
 	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fb -isrc -l* ~o11 src/space_harrier.asm -o bin/space_harrier.o
 	./rln/rln -z -n -a 000000 x x bin/space_harrier.o -o bin/space_harrier.rom
 	echo "bee877002c79efa5853d48934e17753f  bin/space_harrier.rom" | md5sum -c
+
+sprite_banks: sources 
+	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fr -isrc src/sprite_bank_0.asm -o bin/sprite_bank_0.rom
 	./rmac/rmac -fr -isrc src/sprite_bank_1.asm -o bin/sprite_bank_1.rom
 	./rmac/rmac -fr -isrc src/sprite_bank_2.asm -o bin/sprite_bank_2.rom
@@ -19,7 +22,19 @@ space_harrier.rom: sources
 	./rmac/rmac -fr -isrc src/sprite_bank_6.asm -o bin/sprite_bank_6.rom
 	./rmac/rmac -fr -isrc src/sprite_bank_7.asm -o bin/sprite_bank_7.rom
 
+space_harrier_subcpu.rom: sources 
+	$(shell mkdir -p $(BIN_DIR))
+	./rmac/rmac -fb -isrc -l* ~o11 src/space_harrier_subcpu.asm -o bin/space_harrier_subcpu.o
+	./rln/rln -z -n -a 000000 x x bin/space_harrier_subcpu.o -o bin/space_harrier_subcpu.rom
+	echo "2013ac06729e0c3fc601953e621eb21d  bin/space_harrier_subcpu.rom" | md5sum -c
+
 sources: src/*.asm 
+
+subcpu_roms: space_harrier_subcpu.rom
+	$(shell mkdir -p $(ROM_DIR))
+	./utils/CreateSubCPUROMs.py bin/space_harrier_subcpu.rom roms/sharrier/ epr-7182.ic54,epr-7183.ic67
+	echo "32555a2a519655b847e0983900b50754  roms/sharrier/epr-7182.ic54" | md5sum -c
+	echo "2627c4b69b0c1e051bb1147ef636f024  roms/sharrier/epr-7183.ic67" | md5sum -c
 
 cpu_roms: space_harrier.rom
 	$(shell mkdir -p $(ROM_DIR))
@@ -33,7 +48,7 @@ cpu_roms: space_harrier.rom
 	echo "398a42e5ec2ee87b10daa517922b177c  roms/sharrier/epr-7191.ic100" | md5sum -c
 	echo "fb5e63a1dee5a85208cd208e0f30c80e  roms/sharrier/epr-7187.ic87" | md5sum -c
 
-sprite_roms: space_harrier.rom
+sprite_roms: sprite_banks
 	$(shell mkdir -p $(ROM_DIR))
 	./utils/CreateSpriteROMs.py bin/sprite_bank_0.rom roms/sharrier/ epr-7230.ic36,epr-7222.ic28,epr-7214.ic18,epr-7206.ic8 
 	echo "87bd8bb8a1463ffb2b56457d40e2f655  roms/sharrier/epr-7230.ic36" | md5sum -c
@@ -121,3 +136,5 @@ clean:
 	-rm roms/sharrier/epr-7215.ic21
 	-rm roms/sharrier/epr-7207.ic11
 	-rm roms/sharrier/epr-7199.ic1
+	-rm roms/sharrier/epr-7182.ic54
+	-rm roms/sharrier/epr-7183.ic67
