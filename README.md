@@ -14,7 +14,7 @@ sudo apt install build-essentials wine python3
 
 ### Build the assembler toolchain
 
-We use two tools to build the source code: `rmac` and `rln`. If you already have these installed you may have some
+We use three tools to build the source code: `rmac`, `zasm`, and `rln`. If you already have these installed you may have some
 luck using them, if not you can build the versions suggested below as they are known to work. 
 
 First clone the Space Harrier repository:
