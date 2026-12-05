@@ -3,7 +3,7 @@
 BIN_DIR=bin
 ROM_DIR=roms/sharrier
 
-all: cpu_roms subcpu_roms sprite_roms soundcpu_roms mcu.rom
+all: cpu_roms subcpu_roms sprite_roms soundcpu_roms mcu.rom tile_roms
 
 space_harrier.rom: sources 
 	$(shell mkdir -p $(BIN_DIR))
@@ -37,6 +37,10 @@ mcu.rom: sources
 	$(shell mkdir -p $(BIN_DIR))
 	as31 -Fbin -Oroms/sharrier/315-5163a.ic32 src/mcu.asm
 	echo "4007f9ca79e697d1b3990a2c7697156c  roms/sharrier/315-5163a.ic32" | md5sum -c
+
+tiles: sources 
+	$(shell mkdir -p $(BIN_DIR))
+	./rmac/rmac -fr -isrc src/character_tiles.asm src/background_tiles.asm -o bin/tiles.rom
 
 sources: src/*.asm 
 
@@ -108,6 +112,12 @@ sprite_roms: sprite_banks
 	echo "5be9c1f32e2ade9b4733f901bce7e1cd  roms/sharrier/epr-7199.ic1" | md5sum -c
 
 
+tile_roms: tiles
+	$(shell mkdir -p $(ROM_DIR))
+	./utils/CreateTileROMs.py bin/tiles.rom roms/sharrier/ epr-7196.ic31,epr-7197.ic46,epr-7198.ic60
+	echo "3177b10600e7ebbb62e5a6abb54ca916  roms/sharrier/epr-7196.ic31" | md5sum -c
+	echo "e071cb8435ff6c78ae70c99865b2464a  roms/sharrier/epr-7197.ic46" | md5sum -c
+	echo "a0207fbed682caf5bd8bde5db75204fa  roms/sharrier/epr-7198.ic60" | md5sum -c
 
 clean:
 	-rm bin/*.o
@@ -157,3 +167,6 @@ clean:
 	-rm roms/sharrier/epr-7234.ic73
 	-rm roms/sharrier/epr-7233.ic72
 	-rm roms/sharrier/315-5163a.ic32
+	-rm roms/sharrier/epr-7196.ic31
+	-rm roms/sharrier/epr-7197.ic46
+	-rm roms/sharrier/epr-7198.ic60

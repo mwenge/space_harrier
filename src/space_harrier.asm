@@ -2731,7 +2731,7 @@ Motor_WarmUpAndCheck_Skip:                                      ; XREF: $00269C
                 bsr.w   Clear_FgBgTilemapVRAM           ; Fills Foreground & Background Tilemap VRAM ($100000..$103FFF) with sp...
                 bsr.w   Clear_SpriteWorkBuffer          ; Clears Sprite Work Buffer ($042000..$04227F) and writes end-of-list m...
                 bsr.w   Clear_SoundQueue                ; Clears sound command queue buffers at $040500..$04053F
-                move.w  (Tbl_MotorCalibrationCurves).l,d0; Cabinet Motor calibration & response lookup data
+                move.w  (WarmUpPaletteEntry).l,d0; Cabinet Motor calibration & response lookup data
                 bsr.w   Fill_GroundPaletteSolid         ; Fills ground palette RAM ($110F80) and backdrop ($110070/$110074) wit...
                 move.w  #0,($124000).l                  ; Shared RAM: Sub-CPU command / sync word
                 lea     ($108548).l,a0                  ; Text VRAM: Center banner row 10
@@ -15978,12 +15978,7 @@ Tbl_TextUIPalette:
                 dc.l    0, $00FF0094, $0FFF067F
                 dc.w    $0F86
 
-; -----------------------------------------------------------------------------
-; DATA / TABLE: Tbl_MotorCalibrationCurves ($00E356)
-; Cabinet Motor calibration & response lookup data
-; XREF: $0026B2
-; -----------------------------------------------------------------------------
-Tbl_MotorCalibrationCurves:
+WarmUpPaletteEntry:
                 dc.l    $00D00000, $0CFA0BE9, $0AD709C6, $08B507A4, 0, $0CFF0BEE
                 dc.l    $0ADD09CC, $08BB07AA, 0, $0FED0EDC, $0DCB0CBA, $0BA90A98
                 dc.l    0, $0DDF0CCE, $0BBD0AAC, $099B088A, 0, $0DCF0CBE
