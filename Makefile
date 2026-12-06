@@ -3,7 +3,7 @@
 BIN_DIR=bin
 ROM_DIR=roms/sharrier
 
-all: cpu_roms subcpu_roms sprite_roms soundcpu_roms mcu.rom tile_roms
+all: cpu_roms subcpu_roms sprite_roms soundcpu_roms mcu.rom tile_roms ground_rom
 
 space_harrier.rom: sources 
 	$(shell mkdir -p $(BIN_DIR))
@@ -41,6 +41,10 @@ mcu.rom: sources
 tiles: sources 
 	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fr -isrc src/character_tiles.asm src/background_tiles.asm -o bin/tiles.rom
+
+ground: sources 
+	$(shell mkdir -p $(BIN_DIR))
+	./rmac/rmac -fr -isrc src/ground_graphics.asm  -o roms/sharrier/epr-7181.ic2
 
 sources: src/*.asm 
 
@@ -119,6 +123,10 @@ tile_roms: tiles
 	echo "e071cb8435ff6c78ae70c99865b2464a  roms/sharrier/epr-7197.ic46" | md5sum -c
 	echo "a0207fbed682caf5bd8bde5db75204fa  roms/sharrier/epr-7198.ic60" | md5sum -c
 
+ground_rom: ground
+	$(shell mkdir -p $(ROM_DIR))
+	echo "e87f43928c40488d62cd9988f51576d6  roms/sharrier/epr-7181.ic2" | md5sum -c
+
 clean:
 	-rm bin/*.o
 	-rm bin/*.rom
@@ -170,3 +178,4 @@ clean:
 	-rm roms/sharrier/epr-7196.ic31
 	-rm roms/sharrier/epr-7197.ic46
 	-rm roms/sharrier/epr-7198.ic60
+	-rm roms/sharrier/epr-7181.ic2
