@@ -3,7 +3,7 @@
 BIN_DIR=bin
 ROM_DIR=roms/sharrier
 
-all: cpu_roms subcpu_roms sprite_roms soundcpu_roms mcu.rom tile_roms ground_rom sound_sample_roms
+all: cpu_roms subcpu_roms sprite_roms soundcpu_roms mcu.rom tile_roms ground_rom sound_sample_roms zoom_table_rom
 
 sources: src/*.asm 
 
@@ -54,6 +54,10 @@ ground: sources
 sound_samples: sources 
 	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fr -isrc src/sound_samples.asm  -o bin/sound_samples.rom
+
+zoom_table: sources 
+	$(shell mkdir -p $(BIN_DIR))
+	./rmac/rmac -fr -isrc src/zoom_table.asm  -o roms/sharrier/epr-6844.ic123
 
 #
 # Generate ROM files from the assembled sources.
@@ -143,6 +147,10 @@ sound_sample_roms: sound_samples
 	echo "67705c7cd7c4b8b38a0d68bdbe544672  roms/sharrier/epr-7231.ic5" | md5sum -c
 	echo "5ed0a52ba5df8456f4d3d0db05f04b03  roms/sharrier/epr-7232.ic6" | md5sum -c
 
+zoom_table_rom: zoom_table
+	$(shell mkdir -p $(ROM_DIR))
+	echo "c386123756a4eb678265f3ba488373bf  roms/sharrier/epr-6844.ic123" | md5sum -c
+
 clean:
 	-rm bin/*.o
 	-rm bin/*.rom
@@ -197,3 +205,4 @@ clean:
 	-rm roms/sharrier/epr-7181.ic2
 	-rm roms/sharrier/epr-7231.ic5
 	-rm roms/sharrier/epr-7232.ic6
+	-rm roms/sharrier/epr-6844.ic123
