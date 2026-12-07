@@ -3,8 +3,13 @@
 BIN_DIR=bin
 ROM_DIR=roms/sharrier
 
-all: cpu_roms subcpu_roms sprite_roms soundcpu_roms mcu.rom tile_roms ground_rom
+all: cpu_roms subcpu_roms sprite_roms soundcpu_roms mcu.rom tile_roms ground_rom sound_sample_roms
 
+sources: src/*.asm 
+
+#
+# Assemble the sources
+#
 space_harrier.rom: sources 
 	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fb -isrc -l* ~o11 src/space_harrier.asm -o bin/space_harrier.o
@@ -46,8 +51,13 @@ ground: sources
 	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fr -isrc src/ground_graphics.asm  -o roms/sharrier/epr-7181.ic2
 
-sources: src/*.asm 
+sound_samples: sources 
+	$(shell mkdir -p $(BIN_DIR))
+	./rmac/rmac -fr -isrc src/sound_samples.asm  -o bin/sound_samples.rom
 
+#
+# Generate ROM files from the assembled sources.
+#
 cpu_roms: space_harrier.rom
 	$(shell mkdir -p $(ROM_DIR))
 	./utils/CreateCPUROMs.py bin/space_harrier.rom roms/sharrier
@@ -127,6 +137,12 @@ ground_rom: ground
 	$(shell mkdir -p $(ROM_DIR))
 	echo "e87f43928c40488d62cd9988f51576d6  roms/sharrier/epr-7181.ic2" | md5sum -c
 
+sound_sample_roms: sound_samples
+	$(shell mkdir -p $(ROM_DIR))
+	./utils/CreateSoundSampleROMs.py bin/sound_samples.rom roms/sharrier/ epr-7231.ic5,epr-7232.ic6
+	echo "67705c7cd7c4b8b38a0d68bdbe544672  roms/sharrier/epr-7231.ic5" | md5sum -c
+	echo "5ed0a52ba5df8456f4d3d0db05f04b03  roms/sharrier/epr-7232.ic6" | md5sum -c
+
 clean:
 	-rm bin/*.o
 	-rm bin/*.rom
@@ -179,3 +195,5 @@ clean:
 	-rm roms/sharrier/epr-7197.ic46
 	-rm roms/sharrier/epr-7198.ic60
 	-rm roms/sharrier/epr-7181.ic2
+	-rm roms/sharrier/epr-7231.ic5
+	-rm roms/sharrier/epr-7232.ic6
