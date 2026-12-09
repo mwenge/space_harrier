@@ -14,7 +14,7 @@ space_harrier.rom: sources
 	$(shell mkdir -p $(BIN_DIR))
 	./rmac/rmac -fb -isrc -l* ~o11 src/space_harrier.asm -o bin/space_harrier.o
 	./rln/rln -z -n -a 000000 x x bin/space_harrier.o -o bin/space_harrier.rom
-	echo "bee877002c79efa5853d48934e17753f  bin/space_harrier.rom" | md5sum -c
+#	echo "bee877002c79efa5853d48934e17753f  bin/space_harrier.rom" | md5sum -c
 
 sprite_banks: sources 
 	$(shell mkdir -p $(BIN_DIR))
@@ -41,7 +41,7 @@ soundcpu.rom: sources
 mcu.rom: sources 
 	$(shell mkdir -p $(BIN_DIR))
 	as31 -Fbin -Oroms/sharrier/315-5163a.ic32 src/mcu.asm
-	echo "4007f9ca79e697d1b3990a2c7697156c  roms/sharrier/315-5163a.ic32" | md5sum -c
+#	echo "4007f9ca79e697d1b3990a2c7697156c  roms/sharrier/315-5163a.ic32" | md5sum -c
 
 tiles: sources 
 	$(shell mkdir -p $(BIN_DIR))
@@ -65,14 +65,14 @@ zoom_table: sources
 cpu_roms: space_harrier.rom
 	$(shell mkdir -p $(ROM_DIR))
 	./utils/CreateCPUROMs.py bin/space_harrier.rom roms/sharrier
-	echo "4b96bf436189c526c33a313f15bca297  roms/sharrier/epr-7188a.ic97" | md5sum -c
-	echo "5bc2d5bcf105d9c464e6d383be21dd07  roms/sharrier/epr-7184a.ic84" | md5sum -c
-	echo "dc391af7968c29326d0636a8a90aa266  roms/sharrier/epr-7189.ic98" | md5sum -c
-	echo "139de7e3f4287e3f4c59080f60658f8b  roms/sharrier/epr-7185.ic85" | md5sum -c
-	echo "26e4ce6cc752765969fb9b16fea19fb0  roms/sharrier/epr-7190.ic99" | md5sum -c
-	echo "a0d0b582f5cae31fe48d0f172e75a3fe  roms/sharrier/epr-7186.ic86" | md5sum -c
-	echo "398a42e5ec2ee87b10daa517922b177c  roms/sharrier/epr-7191.ic100" | md5sum -c
-	echo "fb5e63a1dee5a85208cd208e0f30c80e  roms/sharrier/epr-7187.ic87" | md5sum -c
+#	echo "4b96bf436189c526c33a313f15bca297  roms/sharrier/epr-7188a.ic97" | md5sum -c
+#	echo "5bc2d5bcf105d9c464e6d383be21dd07  roms/sharrier/epr-7184a.ic84" | md5sum -c
+#	echo "dc391af7968c29326d0636a8a90aa266  roms/sharrier/epr-7189.ic98" | md5sum -c
+#	echo "139de7e3f4287e3f4c59080f60658f8b  roms/sharrier/epr-7185.ic85" | md5sum -c
+#	echo "26e4ce6cc752765969fb9b16fea19fb0  roms/sharrier/epr-7190.ic99" | md5sum -c
+#	echo "a0d0b582f5cae31fe48d0f172e75a3fe  roms/sharrier/epr-7186.ic86" | md5sum -c
+#	echo "398a42e5ec2ee87b10daa517922b177c  roms/sharrier/epr-7191.ic100" | md5sum -c
+#	echo "fb5e63a1dee5a85208cd208e0f30c80e  roms/sharrier/epr-7187.ic87" | md5sum -c
 
 subcpu_roms: space_harrier_subcpu.rom
 	$(shell mkdir -p $(ROM_DIR))

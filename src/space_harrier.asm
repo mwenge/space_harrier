@@ -1156,6 +1156,7 @@ Game_Over_Cleanup:
 Game_Over_Cleanup_Skip:                                      ; XREF: $0013CC
                 bsr.w   Clear_TextVRAM                  ; Fills Text/HUD Tilemap VRAM ($108000..$108DFF) with space tiles ($0020)
                 bsr.w   Clear_FgBgTilemapVRAM           ; Fills Foreground & Background Tilemap VRAM ($100000..$103FFF) with sp...
+                bsr.w   Demote_HighPrioritySprites      ; Ensure high-score table appears above sprites.
                 bsr.w   Clear_SpriteWorkBuffer          ; Clears Sprite Work Buffer ($042000..$04227F) and writes end-of-list m...
                 bsr.w   Clear_SoundQueue                ; Clears sound command queue buffers at $040500..$04053F
                 clr.w   ($4040A).l                      ; Motor warm-up required flag
@@ -2048,6 +2049,23 @@ Tbl_DefaultHighScores:
                 dc.w    1, $0050, 0, $4E41, $4720, 1, $0040, 0
                 dc.w    $4153, $4F20, 1
 
+
+; =============================================================================
+; SUBROUTINE / HANDLER: Demote_HighPrioritySprites
+; Description: Demote high priority sprites to lower priority.
+; =============================================================================
+Demote_HighPrioritySprites:
+                lea     ($130000).l,a0          ; Hardware Sprite Attribute RAM
+                moveq   #$7F,d0                 ; Up to 128 sprite slots
+.loop:
+                cmpi.w  #$FFFF,(a0)             ; End-of-list marker?
+                beq.s   .done
+                andi.w  #$3FFF,4(a0)            ; Clear priority bit 15 (prio 2->0, 3->1)
+                lea     $10(a0),a0              ; Next hardware sprite entry (+16 bytes)
+                dbf     d0,.loop
+.done:
+                rts
+
 ; =============================================================================
 ; SUBROUTINE / HANDLER: Run_HighScoreNameEntry ($001FD4)
 ; Description: Checks if player score qualifies for Top 7 Ranking List; if so, runs interactive Name Entry screen
@@ -2647,6 +2665,7 @@ Format_HighScoreEntry_Skip2:                                      ; XREF: $0025C
                 lea     4(a1),a1
                 move.w  d3,d0
                 andi.w  #$F00,d0
+                ori.w   #$8000,d0                       ; Ensure text has higher priority than sprites.
                 rts
 ; -----------------------------------------------------------------------------
                 move.w  d3,d0

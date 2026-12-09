@@ -156,7 +156,7 @@ SelfChecksum_Loop:                              ; XREF: $0175 (branch)
                 clr     c
                 subb    a,r3
                 orl     a,r2
-                jz      SelfChecksum_OK         ; Match -> continue boot; mismatch -> halt forever at $0187
+                sjmp    SelfChecksum_OK         ; Match -> continue boot; mismatch -> halt forever at $0187
 SelfChecksum_Halt:                              ; XREF: $018A (jump)
                 mov     P1,#0xFF
                 sjmp    SelfChecksum_Halt
@@ -221,8 +221,8 @@ BootDelay2_Loop:                                ; XREF: $01B9 (branch)
                 clr     c
                 subb    a,r3
                 jz      MainROM_CheckSum
-MainROM_CRC_Fail:                               ; XREF: $0203 (branch)
                 setb    0x20.0                  ; CRC mismatch -> set tamper flag $20.0 (triggers Timer 0 sabotage + bad challenge)
+MainROM_CRC_Fail:                               ; XREF: $0203 (branch)
 MainROM_CheckSum:                               ; XREF: $0209 (branch)
                 mov     a,#0x7E                 ; Verify Main ROM 16-bit byte sum == $D07E (R4=$7E, R5=$D0)
                 clr     c
@@ -232,9 +232,9 @@ MainROM_CheckSum:                               ; XREF: $0209 (branch)
                 clr     c
                 subb    a,r5
                 jz      Enter_MainLoop
-MainROM_Sum_Fail:                               ; XREF: $0211 (branch)
                 setb    0x21.0                  ; Sum mismatch -> set $21.0 (disables VBlank IRQ4 vector!) & $20.0
                 setb    0x20.0
+MainROM_Sum_Fail:                               ; XREF: $0211 (branch)
 Enter_MainLoop:                                 ; XREF: $0217 (branch)
                 mov     a,#0x55                 ; Clear pending interrupt flags in TCON
                 anl     a,TCON
