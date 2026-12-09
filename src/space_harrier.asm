@@ -1817,29 +1817,52 @@ Tbl_TitleLogoZoom_Frames:
 ; XREF: $00171A, $001758, $0017B2, $00181C
 ; -----------------------------------------------------------------------------
 Tbl_TitleSpritePlacements:
-                dc.w    3, $F5E2, 0, $0106, $00D8, $7F60, $000A, $1700
-                dc.w    3, $F5E2, 0, $0138, $00D8, $7F40, $0014, $1700
-                dc.w    3, $F5E2, 0, $014C, $00D8, $7F30, $001E, $1700
-                dc.w    3, $F5E2, 0, $0160, $00D8, $7F20, $0028, $1700
-                dc.w    3, $F5E2, 0, $016A, $00D8, $7F18, $0032, $1700
-                dc.w    3, $F5E2, 0, $0174, $00D8, $7F10, $003C, $1700
-                dc.w    3, $F5E2, 0, $00D4, $00D8, $7F7F, $0046, $1700
-                dc.w    3, $DA08, 0, $0110, $00E0, $7F7F, $0104, $1100
-                dc.w    3, $DA3A, 0, $01BA, $00E0, $7F7F, $010E, $2400
-                dc.w    3, $E57A, 0, $00CA, $00E0, $7F18, $0140, $2000
-                dc.w    3, $E57A, 0, $00D9, $00E0, $7F18, $014A, $2000
-                dc.w    3, $E57A, 0, $0129, $00E0, $7F18, $0154, $2000
-                dc.w    3, $E57A, 0, $0138, $00E0, $7F18, $015E, $2000
-                dc.w    3, $E57A, 0, $0147, $00E0, $7F18, $0168, $2000
-                dc.w    3, $E57A, 0, $0156, $00E0, $7F18, $0172, $2000
-                dc.w    3, $E57A, 0, $0165, $00E0, $7F18, $017C, $2000
-                dc.w    3, $E57A, 0, $0174, $00E0, $7F18, $0186, $2000
-                dc.w    3, $E57A, 0, $0183, $00E0, $7F18, $0190, $2000
-                dc.w    3, $F984, 0, $0160, $00C8, $7F60, $019A, $8200
-                dc.w    3, $F272, 0, $01C0, $0074, $7F7F, $0136, $AA00
-                dc.w    3, $EDB8, 0, $0110, $008C, $7F7F, $0105, $1100
-                dc.w    3, $F272, 0, $0160, $00E0, $7F00, 0, 0
-                dc.w    3, $F272, 0, $0160, $00E0, $7F00, 0, 0
+                dc.l    SprDesc_GroundExplosion
+                dc.w    $0000, $0106, $00D8, $7F60, $000A, $1700
+                dc.l    SprDesc_GroundExplosion
+                dc.w    $0000, $0138, $00D8, $7F40, $0014, $1700
+                dc.l    SprDesc_GroundExplosion
+                dc.w    $0000, $014C, $00D8, $7F30, $001E, $1700
+                dc.l    SprDesc_GroundExplosion
+                dc.w    $0000, $0160, $00D8, $7F20, $0028, $1700
+                dc.l    SprDesc_GroundExplosion
+                dc.w    $0000, $016A, $00D8, $7F18, $0032, $1700
+                dc.l    SprDesc_GroundExplosion
+                dc.w    $0000, $0174, $00D8, $7F10, $003C, $1700
+                dc.l    SprDesc_GroundExplosion
+                dc.w    $0000, $00D4, $00D8, $7F7F, $0046, $1700
+                dc.l    SprFrame_03DA08
+                dc.w    $0000, $0110, $00E0, $7F7F, $0104, $1100
+                dc.l    SprFrame_03DA3A
+                dc.w    $0000, $01BA, $00E0, $7F7F, $010E, $2400
+                dc.l    SprFrame_03E57A
+                dc.w    $0000, $00CA, $00E0, $7F18, $0140, $2000
+                dc.l    SprFrame_03E57A
+                dc.w    $0000, $00D9, $00E0, $7F18, $014A, $2000
+                dc.l    SprFrame_03E57A
+                dc.w    $0000, $0129, $00E0, $7F18, $0154, $2000
+                dc.l    SprFrame_03E57A
+                dc.w    $0000, $0138, $00E0, $7F18, $015E, $2000
+                dc.l    SprFrame_03E57A
+                dc.w    $0000, $0147, $00E0, $7F18, $0168, $2000
+                dc.l    SprFrame_03E57A
+                dc.w    $0000, $0156, $00E0, $7F18, $0172, $2000
+                dc.l    SprFrame_03E57A
+                dc.w    $0000, $0165, $00E0, $7F18, $017C, $2000
+                dc.l    SprFrame_03E57A
+                dc.w    $0000, $0174, $00E0, $7F18, $0186, $2000
+                dc.l    SprFrame_03E57A
+                dc.w    $0000, $0183, $00E0, $7F18, $0190, $2000
+                dc.l    SprDesc_SquillaBossInit
+                dc.w    $0000, $0160, $00C8, $7F60, $019A, $8200
+                dc.l    SprDesc_TitleAnim8_0
+                dc.w    $0000, $01C0, $0074, $7F7F, $0136, $AA00
+                dc.l    SprDesc_TitleAnim32_1
+                dc.w    $0000, $0110, $008C, $7F7F, $0105, $1100
+                dc.l    SprDesc_TitleAnim8_0
+                dc.w    $0000, $0160, $00E0, $7F00, $0000, $0000
+                dc.l    SprDesc_TitleAnim8_0
+                dc.w    $0000, $0160, $00E0, $7F00, $0000, $0000
 
 ; -----------------------------------------------------------------------------
 ; DATA / TABLE: ObjTpl_Title_00_Master ($001C10)
@@ -9150,11 +9173,10 @@ Stream_ClearContinueArea2:
 ; XREF: $0031F8
 ; -----------------------------------------------------------------------------
 ObjTpl_71_LockOnReticle:
-                dc.w    $8000                           ; +$00: Flags (Active)
-                dc.l    Obj_LockOnReticleController     ; +$02: Handler ($00698E)
-                dc.w    $0000, $0000, $0000, $0000, $007F, $0000, $0000, $0070
-                dc.w    $2103, $0000, $0003, $F092, $0000, $0000, $0000, $0000
-                dc.w    $0000, $0000, $0000, $0000
+                dc.w    $8000, $0000, $698E, $0000, $0000, $0000, $0000, $007F
+                dc.w    $0000, $0000, $0070, $2103, $0000
+                dc.l    SprFrame_03F092
+                dc.w    $0000, $0000, $0000, $0000, $0000, $0000, $0000, $0000
 
 ; =============================================================================
 ; SUBROUTINE / HANDLER: Obj_LockOnReticleController ($00698E)
@@ -9839,18 +9861,76 @@ Tbl_PlayerRunFrames:                                      ; XREF: $007124
                 dc.l    SprFrame_03F5A6, 0
 
 Tbl_PlayerBankFrames:                                      ; XREF: $007138
-                dc.l    $0003FB14, 0, $0003FAE2, 0, $0003FAB0, 0
-                dc.l    SprFrame_03FA7E, 0, $0003FAB0, $00000100, $0003FAE2, $00000100
-                dc.l    $0003FB14, $00000100, $0003FB14, 0, $0003FAE2, 0
-                dc.l    $0003FAB0, 0, SprFrame_03FA7E, 0, $0003FAB0, $00000100
-                dc.l    $0003FAE2, $00000100, $0003FB14, $00000100, $0003FB14, 0
-                dc.l    $0003FAE2, 0, $0003FAB0, 0, SprFrame_03FA7E, 0
-                dc.l    $0003FAB0, $00000100, $0003FAE2, $00000100, $0003FB14, $00000100
-                dc.l    $0003FAE2, 0, $0003FAB0, 0, SprFrame_03FA7E, 0
-                dc.l    SprFrame_03FA7E, 0, SprFrame_03FA7E, 0, $0003FAB0, $00000100
-                dc.l    $0003FAE2, $00000100, $0003FAB0, 0, SprFrame_03FA7E, 0
-                dc.l    SprFrame_03FA7E, 0, SprFrame_03FA7E, 0, SprFrame_03FA7E, 0
-                dc.l    SprFrame_03FA7E, 0, $0003FAB0, $00000100
+                dc.l    SprFrame_03FB14
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FAE2
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FB14
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FB14
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FAE2
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FB14
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FB14
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FAE2
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FB14
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FAE2
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FAE2
+                dc.w    $0000, $0100
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0000, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0000, $0100
 
 Tbl_PlayerFlyBankThresholds:                                      ; XREF: $00715A
                 dc.l    $00ED011A, $01470174, $01A101CE
@@ -10131,53 +10211,156 @@ Tbl_PlayerDeathAnimPtrs:
                 dc.l    Anim_PlayerDeath_6, Anim_PlayerDeath_7
 
 Anim_PlayerDeath_0:                                      ; XREF: $007634
-                dc.l    $00090003, $F6DC0400, 3, $F6E60400, 3, $F6F00400
-                dc.l    3, $F6FA0400, 3, $E1E20400, 3, $F70E0400
-                dc.l    3, $F7180400, 3, $F7220400, 3, $FA7E0400
-                dc.w    0
+                dc.w    $0009
+                dc.l    SprFrame_03F6DC
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F6E6
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F6F0
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F6FA
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03E1E2
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F70E
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F718
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F722
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
 
 Anim_PlayerDeath_1:                                      ; XREF: $007638
-                dc.l    $00090003, $F6DC0400, 3, $F6E60400, 3, $F6F00400
-                dc.l    3, $F6FA0400, 3, $F7040400, 3, $F70E0400
-                dc.l    3, $F7180400, 3, $F7220400, 3, $FA7E0400
-                dc.w    0
+                dc.w    $0009
+                dc.l    SprFrame_03F6DC
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F6E6
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F6F0
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F6FA
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F704
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F70E
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F718
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03F722
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
 
 Anim_PlayerDeath_2:                                      ; XREF: $00763C
-                dc.l    $000B0003, $FA7E0400, 3, $DFD00400, 3, $DFDA0400
-                dc.l    3, $DFE40400, 3, $E1BA0400, 3, $E1C40400
-                dc.l    3, $E1CE0400, 3, $E1D80400, 3, $DFDA0400
-                dc.l    3, $DFD00400, 3, $FA7E0400
-                dc.w    0
+                dc.w    $000B
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFD0
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFDA
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFE4
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03E1BA
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03E1C4
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03E1CE
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03E1D8
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFDA
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFD0
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
 
 Anim_PlayerDeath_3:                                      ; XREF: $007640
-                dc.l    $00070003, $FA7E0400, 3, $DFD00400, 3, $DFDA0400
-                dc.l    3, $DFE40400, 3, $DFDA0400, 3, $DFD00400
-                dc.l    3, $FA7E0400
-                dc.w    0
+                dc.w    $0007
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFD0
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFDA
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFE4
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFDA
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03DFD0
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
 
 Anim_PlayerDeath_4:                                      ; XREF: $007644
-                dc.l    $00070003, $FA7E0400, 3, $FAB00401, 3, $FAE20401
-                dc.l    3, $FB140401, 3, $FAE20401, 3, $FAB00401
-                dc.l    3, $FA7E0400
-                dc.w    0
+                dc.w    $0007
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FB14
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
 
 Anim_PlayerDeath_5:                                      ; XREF: $007648
-                dc.l    $00070003, $FA7E0400, 3, $FAB00401, 3, $FAE20401
-                dc.l    3, $FB140401, 3, $FAE20401, 3, $FAB00401
-                dc.l    3, $FA7E0400
-                dc.w    0
+                dc.w    $0007
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FB14
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
 
 Anim_PlayerDeath_6:                                      ; XREF: $00764C
-                dc.l    $00070003, $FA7E0400, 3, $FAB00401, 3, $FAE20401
-                dc.l    3, $FB140401, 3, $FAE20401, 3, $FAB00401
-                dc.l    3, $FA7E0400
-                dc.w    0
+                dc.w    $0007
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FB14
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
 
 Anim_PlayerDeath_7:                                      ; XREF: $007650
-                dc.l    $00070003, $FA7E0400, 3, $FAB00401, 3, $FAE20401
-                dc.l    3, $FB140401, 3, $FAE20401, 3, $FAB00401
-                dc.l    3, $FA7E0400
-                dc.w    0
+                dc.w    $0007
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FB14
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAE2
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FAB0
+                dc.w    $0401, $0000
+                dc.l    SprFrame_03FA7E
+                dc.w    $0400, $0000
 
 ; =============================================================================
 ; SUBROUTINE / HANDLER: Draw_PlayerGetReadyBanner ($007864)
@@ -13251,10 +13434,7 @@ Update_IdaSalpedonPalette_Skip:                                      ; XREF: $00
 ; -----------------------------------------------------------------------------
 
 Tbl_IdaSalpedonFramePtrs:                                      ; XREF: $009F1E
-                dc.w    3
-                dc.w $e318
-                dc.w    3
-                dc.w  $e37c 
+                dc.l    SprFrame_03E318, SprFrame_03E37C
 
 ; =============================================================================
 ; SUBROUTINE / HANDLER: Set_BossPartSpriteAndPalette ($009F2E)
@@ -13756,10 +13936,12 @@ Update_WiwiJumboSpriteFrame_Skip:                                      ; XREF: $
 ; -----------------------------------------------------------------------------
 
 Tbl_WiwiJumboFramePtrs:                                      ; XREF: $00A4DA
-                dc.w    3, $E3AE
+                dc.l    SprFrame_03E3AE
 
 Tbl_WiwiJumboFrameYOffsets:                                      ; XREF: $00A4E8
-                dc.w    $C300, 0, 3, $E3AE, $CB00, 0
+                dc.w    $C300, $0000
+                dc.l    SprFrame_03E3AE
+                dc.w    $CB00, $0000
 
 ; =============================================================================
 ; SUBROUTINE / HANDLER: Apply_BossDamagePaletteShift ($00A506)
@@ -25766,64 +25948,98 @@ HorizTile_030ACA:
                 dc.w    $0100
                 dc.w    $0100
 HorizTile_030B1A:
-                dc.w    $0003
-                dc.l    $0EDC0003, $0C0C0003, $0EAC0003, $0BDC0003, $0E7C0003
-                dc.l    $102C0003, $0E4C0003, $0FFC0003, $0E1C0003, $0FCC0003, $0DEC0003
-                dc.l    $0F9C0003, $0DBC0003, $0F6C0003, $0D8C0003, $0F3C0003, $0D5C0003
-                dc.l    $0F0C0003, $0D2C0003, $0EDC0003, $0CFC0003, $0EAC0003, $0CCC0003
-                dc.l    $0E7C0003, $0C9C0003, $0E4C0003, $0C6C0003, $0E1C0003, $0C3C0003
-                dc.l    $0DEC0003, $0C0C0003, $0DBC0003, $0BDC0003, $0D8C0003, $102C0003
-                dc.l    $0D5C0003, $0FFC0003, $0D2C0003, $0FCC0003, $0CFC0003, $0F9C0003
-                dc.l    $0CCC0003, $0F6C0003, $0C9C0003, $0F3C0003, $0C6C0003, $0F0C0003
-                dc.w    $0C3C
+                dc.l    HorizTile_030EDC, HorizTile_030C0C, HorizTile_030EAC, HorizTile_030BDC
+                dc.l    HorizTile_030E7C, HorizTile_03102C, HorizTile_030E4C, HorizTile_030FFC
+                dc.l    HorizTile_030E1C, HorizTile_030FCC, HorizTile_030DEC, HorizTile_030F9C
+                dc.l    HorizTile_030DBC, HorizTile_030F6C, HorizTile_030D8C, HorizTile_030F3C
+                dc.l    HorizTile_030D5C, HorizTile_030F0C, HorizTile_030D2C, HorizTile_030EDC
+                dc.l    HorizTile_030CFC, HorizTile_030EAC, HorizTile_030CCC, HorizTile_030E7C
+                dc.l    HorizTile_030C9C, HorizTile_030E4C, HorizTile_030C6C, HorizTile_030E1C
+                dc.l    HorizTile_030C3C, HorizTile_030DEC, HorizTile_030C0C, HorizTile_030DBC
+                dc.l    HorizTile_030BDC, HorizTile_030D8C, HorizTile_03102C, HorizTile_030D5C
+                dc.l    HorizTile_030FFC, HorizTile_030D2C, HorizTile_030FCC, HorizTile_030CFC
+                dc.l    HorizTile_030F9C, HorizTile_030CCC, HorizTile_030F6C, HorizTile_030C9C
+                dc.l    HorizTile_030F3C, HorizTile_030C6C, HorizTile_030F0C, HorizTile_030C3C
 HorizTile_030BDA:
                 dc.w    $0303
 HorizTile_030BDC:
                 dc.l    $01400140, $01400140, $01400140, $01400140, $01400140
                 dc.l    $01410140, $01400140, $01400142, $01480149, $014A0141, $0140014B
-                dc.l    $014C014D, $01400140, $01400140, $01400140, $01400140, $01430144
+                dc.l    $014C014D
+HorizTile_030C0C:
+                dc.l    $01400140, $01400140, $01400140, $01400140, $01430144
                 dc.l    $01450146, $01470140, $01400140, $014E014F, $01500151, $01520146
-                dc.l    $01530147, $01400140, $01420143, $01400140, $01400140, $01400140
+                dc.l    $01530147
+HorizTile_030C3C:
+                dc.l    $01400140, $01420143, $01400140, $01400140, $01400140
                 dc.l    $014D014E, $01400154, $01400140, $01460147, $01510152, $01540155
-                dc.l    $014B014C, $01400140, $01400140, $01400140, $01400140, $01400140
+                dc.l    $014B014C
+HorizTile_030C6C:
+                dc.l    $01400140, $01400140, $01400140, $01400140, $01400140
                 dc.l    $01440145, $01400140, $01400140, $014B014C, $014F0150, $014B014C
-                dcb.l   10, $01400140
+                dcb.l   1, $01400140
+HorizTile_030C9C:
+                dcb.l   9, $01400140
                 dc.l    $01400141, $01560156, $01540148
+HorizTile_030CCC:
                 dcb.l   8, $01400140
                 dc.l    $0157014A, $01580148, $01490158, $0159015A
+HorizTile_030CFC:
                 dcb.l   8, $01400140
                 dc.l    $015B0147, $0158015C, $015D015E, $015E015F
+HorizTile_030D2C:
                 dcb.l   8, $01400140
                 dc.l    $01600160, $015C015E, $015F0160, $0160015C
+HorizTile_030D5C:
                 dcb.l   8, $01400140
                 dc.l    $01610162, $01560156, $01630164, $01640161
+HorizTile_030D8C:
                 dcb.l   8, $01400140
                 dc.l    $01650166, $01640161, $01670168, $01690168
+HorizTile_030DBC:
                 dcb.l   8, $01400140
                 dc.l    $01680169, $016A016B, $016C016D, $016C016B
+HorizTile_030DEC:
                 dcb.l   8, $01400140
                 dc.l    $016C016E, $016B016C, $016F0170, $01650166
+HorizTile_030E1C:
                 dcb.l   8, $01400140
                 dc.l    $01660167, $01680168, $01690168, $01690169
+HorizTile_030E4C:
                 dcb.l   8, $01400140
                 dc.l    $016A016E, $016B016C, $016F0170, $01650166
+HorizTile_030E7C:
                 dcb.l   8, $01400140
-                dc.l    $01670168, $0169016A, $016B016C, $016B016C, $01400140, $01400140
+                dc.l    $01670168, $0169016A, $016B016C, $016B016C
+HorizTile_030EAC:
+                dc.l    $01400140, $01400140
                 dc.l    $01400140, $01400140, $01440145, $01400140, $01400140, $01400140
                 dc.l    $014F0150, $016B016C, $01710172
-                dcb.l   21, $01400140
+                dcb.l   1, $01400140
+HorizTile_030EDC:
+                dcb.l   12, $01400140
+HorizTile_030F0C:
+                dcb.l   8, $01400140
                 dc.l    $0140014B, $014C0148, $01490158, $0159015A
+HorizTile_030F3C:
                 dcb.l   6, $01400140
                 dc.l    $01400154, $01410140, $015B0149, $01580146, $01470155, $014A0141
+HorizTile_030F6C:
                 dc.l    $01400140, $01400140, $01400140, $01400140, $01620140, $01400140
                 dc.l    $01730141, $01400140, $01560156, $01540148, $0157014A, $01580140
+HorizTile_030F9C:
                 dcb.l   6, $01400140
                 dc.l    $01540140, $01400140, $01400140, $01620156, $0155014B, $014C0146
+HorizTile_030FCC:
                 dc.l    $01400140, $01400154, $016F0170, $01400140, $01400140, $01400155
                 dc.l    $01620140, $01400140, $01530147, $01620174, $01560156
-                dcb.l   7, $01400140
+                dcb.l   1, $01400140
+HorizTile_030FFC:
+                dcb.l   6, $01400140
                 dc.l    $01400162, $01400140, $01400162, $0162014B, $014C0156
-                dcb.l   13, $01400140
+                dcb.l   1, $01400140
+HorizTile_03102C:
+                dcb.l   12, $01400140
 
 HorizonDesc_LayerA_0:                                      ; XREF: $015ADA, $015B02
                 dc.l    HorizTile_031176, HorizTile_031074, HorizTile_031174
@@ -26006,65 +26222,97 @@ HorizTile_031556:
                 dc.l    $01A0022C, $022D0228, $02340235, $02360237, $02380239
                 dc.w    $023A
 HorizTile_031576:
-                dc.w    $0003
-                dc.l    $19380003, $16680003, $19080003, $16380003, $18D80003, $1A880003
-                dc.l    $18A80003, $1A580003, $18780003, $1A280003, $18480003, $19F80003
-                dc.l    $18180003, $19C80003, $17E80003, $19980003, $17B80003, $19680003
-                dc.l    $17880003, $19380003, $17580003, $19080003, $17280003, $18D80003
-                dc.l    $16F80003, $18A80003, $16C80003, $18780003, $16980003, $18480003
-                dc.l    $16680003, $18180003, $16380003, $17E80003, $1A880003, $17B80003
-                dc.l    $1A580003, $17880003, $1A280003, $17580003, $19F80003, $17280003
-                dc.l    $19C80003, $16F80003, $19980003, $16C80003, $19680003
-                dc.w    $1698
+                dc.l    HorizTile_031938, HorizTile_031668, HorizTile_031908, HorizTile_031638
+                dc.l    HorizTile_0318D8, HorizTile_031A88, HorizTile_0318A8, HorizTile_031A58
+                dc.l    HorizTile_031878, HorizTile_031A28, HorizTile_031848, HorizTile_0319F8
+                dc.l    HorizTile_031818, HorizTile_0319C8, HorizTile_0317E8, HorizTile_031998
+                dc.l    HorizTile_0317B8, HorizTile_031968, HorizTile_031788, HorizTile_031938
+                dc.l    HorizTile_031758, HorizTile_031908, HorizTile_031728, HorizTile_0318D8
+                dc.l    HorizTile_0316F8, HorizTile_0318A8, HorizTile_0316C8, HorizTile_031878
+                dc.l    HorizTile_031698, HorizTile_031848, HorizTile_031668, HorizTile_031818
+                dc.l    HorizTile_031638, HorizTile_0317E8, HorizTile_031A88, HorizTile_0317B8
+                dc.l    HorizTile_031A58, HorizTile_031788, HorizTile_031A28, HorizTile_031758
+                dc.l    HorizTile_0319F8, HorizTile_031728, HorizTile_0319C8, HorizTile_0316F8
+                dc.l    HorizTile_031998, HorizTile_0316C8, HorizTile_031968, HorizTile_031698
 HorizTile_031636:
                 dc.w    $0303
 HorizTile_031638:
                 dcb.l   6, $02600260
                 dc.l    $02610262, $02630264, $026D026D, $026D026D, $026D026D, $026D026E
+HorizTile_031668:
                 dc.l    $02600260, $02600260, $02600260, $02600260, $02650266, $02670268
                 dc.l    $0269026A, $026B026C, $026D026E, $026E026E, $026D026D, $026D026D
+HorizTile_031698:
                 dc.l    $02600260, $02600260, $02600260, $02600260, $026F0270, $02710272
                 dc.l    $02730274, $02750276, $027F0280, $0281026D, $026D026D, $027E0280
+HorizTile_0316C8:
                 dc.l    $02600260, $02600260, $02600260, $02600260, $02770278, $0279027A
                 dc.l    $027B027C, $027D027E, $0281026D, $026D026E, $026D026D, $026D026D
+HorizTile_0316F8:
                 dc.l    $02600260, $02600260, $02600260, $02600260, $02820283, $02840284
                 dc.l    $02850286, $02740275, $0289028A, $028B028B, $028C026D, $026D027F
+HorizTile_031728:
                 dc.l    $02600260, $02600260, $02600260, $02600260, $02870288, $026B026C
                 dc.l    $026F0270, $02710272, $026D028D, $026D026D, $027F0280, $0281026D
+HorizTile_031758:
                 dc.l    $02600260, $02600260, $02600260, $02600260, $028E028F, $02900291
                 dc.l    $02920293, $02940273, $026D026E, $02980299, $0289028A, $028B028C
+HorizTile_031788:
                 dc.l    $02600260, $02600260, $02600260, $02600260, $02740295, $02960297
                 dc.l    $02600260, $02600260, $029A026E, $026E026E, $026D026D, $026D026D
+HorizTile_0317B8:
                 dcb.l   8, $02600260
                 dc.l    $026D026D, $026D026D, $026D026D, $026D026D
+HorizTile_0317E8:
                 dcb.l   8, $02600260
                 dc.l    $026D026D, $026D026D, $026D026D, $026D026D
+HorizTile_031818:
                 dcb.l   8, $02600260
                 dc.l    $026D026D, $026D026D, $026D026D, $026D026D
+HorizTile_031848:
                 dcb.l   6, $02600260
                 dc.l    $02610262, $02630264, $026D026D, $026D026D, $026D026D, $026D026E
+HorizTile_031878:
                 dc.l    $02600260, $02600260, $0288026B, $026C026F, $027B027C, $027D027E
                 dc.l    $029B029C, $029D029E, $026D026D, $026D026D, $026D026D, $02A702A8
+HorizTile_0318A8:
                 dc.l    $02700271, $0272028E, $028F0290, $02910292, $029F02A0, $02A102A2
                 dc.l    $02A302A4, $02A502A6, $02A9026D, $026D026D, $026D026D, $02AA026D
+HorizTile_0318D8:
                 dc.l    $02930294, $02730274, $02950296, $02970260, $02AB02AC, $02AD02AE
                 dc.l    $02AF02B0, $02B10284, $02B2026D, $026D026D, $02B3026D, $02B4028B
+HorizTile_031908:
                 dc.l    $02600260, $02600260, $02600260, $02600260, $02850286, $02740275
                 dc.l    $02870260, $02600260, $028C026D, $026D027F, $026D026D, $026D026D
+HorizTile_031938:
                 dcb.l   8, $02600260
-                dc.l    $026D026D, $026D026D, $026D026D, $026D026D, $02600260, $02600260
+                dc.l    $026D026D, $026D026D, $026D026D, $026D026D
+HorizTile_031968:
+                dc.l    $02600260, $02600260
                 dc.l    $02600260, $02600260, $02600260, $02610262, $02630264, $026502B5
-                dc.l    $026D026D, $026D026D, $026D026E, $026D02B6, $02600260, $02600260
+                dc.l    $026D026D, $026D026D, $026D026E, $026D02B6
+HorizTile_031998:
+                dc.l    $02600260, $02600260
                 dc.l    $02600260, $02600260, $02B70282, $02830284, $02850286, $02B802B9
-                dc.l    $02990289, $028A028B, $028C026D, $026D026D, $02600260, $02600260
+                dc.l    $02990289, $028A028B, $028C026D, $026D026D
+HorizTile_0319C8:
+                dc.l    $02600260, $02600260
                 dc.l    $02600260, $02600260, $02BA02BB, $02730274, $02750287, $02BC0260
-                dc.l    $02BD02BE, $026D026D, $027F026D, $026D026D, $02600260, $02600260
+                dc.l    $02BD02BE, $026D026D, $027F026D, $026D026D
+HorizTile_0319F8:
+                dc.l    $02600260, $02600260
                 dc.l    $02600260, $02600260, $02600260, $02600261, $02620263, $02640265
-                dc.l    $026D026D, $026D026D, $026D026D, $026E026D, $02600260, $02600260
+                dc.l    $026D026D, $026D026D, $026D026D, $026E026D
+HorizTile_031A28:
+                dc.l    $02600260, $02600260
                 dc.l    $02600260, $02600260, $02B502BF, $02940273, $02740275, $02760277
-                dc.l    $02B602C0, $028D026D, $026D027F, $02800281, $02600260, $02600260
+                dc.l    $02B602C0, $028D026D, $026D027F, $02800281
+HorizTile_031A58:
+                dc.l    $02600260, $02600260
                 dc.l    $02600260, $02600260, $02780279, $027A02C1, $02B70282, $02830284
-                dc.l    $026D026D, $026E0298, $02990289, $028A028B, $02600260, $02600260
+                dc.l    $026D026D, $026E0298, $02990289, $028A028B
+HorizTile_031A88:
+                dc.l    $02600260, $02600260
                 dc.l    $02600260, $02600260, $028502C2, $02C30266, $02670268, $0269026A
                 dc.l    $028C029A, $026E026E, $026E026E, $026D026D
 
@@ -26368,65 +26616,93 @@ HorizTile_032392:
                 dc.l    $02E002E0, $02E002E0, $02E002FC, $02E402E3, $02E302E2, $02E202E0
                 dc.w    $02E0
 HorizTile_0323D2:
-                dc.w    $0003
-                dc.l    $30940003, $25540003, $2FD40003, $24940003, $2F140003
-                dc.l    $35D40003, $2E540003, $35140003, $2D940003, $34540003, $2CD40003
-                dc.l    $33940003, $2C140003, $32D40003, $2B540003, $32140003, $2A940003
-                dc.l    $31540003, $29D40003, $30940003, $29140003, $2FD40003, $28540003
-                dc.l    $2F140003, $27940003, $2E540003, $26D40003, $2D940003, $26140003
-                dc.l    $2CD40003, $25540003, $2C140003, $24940003, $2B540003, $35D40003
-                dc.l    $2A940003, $35140003, $29D40003, $34540003, $29140003, $33940003
-                dc.l    $28540003, $32D40003, $27940003, $32140003, $26D40003, $31540003
-                dc.w    $2614
+                dc.l    HorizTile_033094, HorizTile_032554, HorizTile_032FD4, HorizTile_032494
+                dc.l    HorizTile_032F14, HorizTile_0335D4, HorizTile_032E54, HorizTile_033514
+                dc.l    HorizTile_032D94, HorizTile_033454, HorizTile_032CD4, HorizTile_033394
+                dc.l    HorizTile_032C14, HorizTile_0332D4, HorizTile_032B54, HorizTile_033214
+                dc.l    HorizTile_032A94, HorizTile_033154, HorizTile_0329D4, HorizTile_033094
+                dc.l    HorizTile_032914, HorizTile_032FD4, HorizTile_032854, HorizTile_032F14
+                dc.l    HorizTile_032794, HorizTile_032E54, HorizTile_0326D4, HorizTile_032D94
+                dc.l    HorizTile_032614, HorizTile_032CD4, HorizTile_032554, HorizTile_032C14
+                dc.l    HorizTile_032494, HorizTile_032B54, HorizTile_0335D4, HorizTile_032A94
+                dc.l    HorizTile_033514, HorizTile_0329D4, HorizTile_033454, HorizTile_032914
+                dc.l    HorizTile_033394, HorizTile_032854, HorizTile_0332D4, HorizTile_032794
+                dc.l    HorizTile_033214, HorizTile_0326D4, HorizTile_033154, HorizTile_032614
 HorizTile_032492:
                 dc.w    $030C
 HorizTile_032494:
-                dcb.l   89, $03200320
+                dcb.l   48, $03200320
+HorizTile_032554:
+                dcb.l   41, $03200320
                 dc.l    $03200321, $03200320, $03200320, $03220323, $03240325, $03220320
                 dc.l    $03220325
+HorizTile_032614:
                 dcb.l   40, $03200320
                 dc.l    $03260320, $03200320, $03200320, $03200320, $03270324, $03280329
                 dc.l    $032A0324, $03250322
-                dcb.l   91, $03200320
+HorizTile_0326D4:
+                dcb.l   48, $03200320
+HorizTile_032794:
+                dcb.l   43, $03200320
                 dc.l    $03210320, $03200320, $03200322, $0325032B, $03250322
+HorizTile_032854:
                 dcb.l   44, $03200320
                 dc.l    $03280329, $032A0325, $032C0320, $03220322
+HorizTile_032914:
                 dcb.l   40, $03200320
                 dc.l    $03200326, $03200320, $03200320, $0320032D, $032B0327, $03250322
                 dc.l    $0322032E, $032F0330
+HorizTile_0329D4:
                 dcb.l   44, $03200320
                 dc.l    $03240322, $03310322, $03220323, $03220320
+HorizTile_032A94:
                 dcb.l   47, $03200320
                 dc.l    $0322032E
+HorizTile_032B54:
                 dcb.l   44, $03200320
                 dc.l    $032F0322, $03200320, $03220325, $032C0324
+HorizTile_032C14:
                 dcb.l   44, $03200320
                 dc.l    $03230322, $03200324, $03250322, $032E032F
+HorizTile_032CD4:
                 dcb.l   44, $03200320
                 dc.l    $03220323, $032B0322
-                dcb.l   47, $03200320
+                dcb.l   2, $03200320
+HorizTile_032D94:
+                dcb.l   45, $03200320
                 dc.l    $03220325, $0322032B, $03220328
+HorizTile_032E54:
                 dcb.l   44, $03200320
                 dc.l    $0329032A, $03220327, $03220325, $03240325
+HorizTile_032F14:
                 dcb.l   44, $03200320
                 dc.l    $03220332, $03330322, $03340335, $03360337
+HorizTile_032FD4:
                 dcb.l   44, $03200320
                 dc.l    $0322032B, $03220323, $03250324, $03220320
+HorizTile_033094:
                 dcb.l   43, $03200320
                 dc.l    $03200321, $03220325, $032B0323, $03240322, $03250325
+HorizTile_033154:
                 dcb.l   44, $03200320
                 dc.l    $03220328, $0329032A, $03220325, $03220323
+HorizTile_033214:
                 dcb.l   44, $03200320
                 dc.l    $032C0322, $03200320, $03200322, $03320333
+HorizTile_0332D4:
                 dcb.l   44, $03200320
                 dc.l    $03250322, $032B0323, $03220320
-                dcb.l   16, $03200320
+                dcb.l   1, $03200320
+HorizTile_033394:
+                dcb.l   15, $03200320
                 dc.l    $03200348, $03200320, $03200320, $03200320, $03200351, $03200320
                 dc.l    $03200320, $03200320, $0320035A, $03200320, $03200320, $03200320
                 dc.l    $03200363, $03200320, $03200320, $03200320, $0320036C, $03200320
                 dc.l    $03200320, $03200320, $03200375
                 dcb.l   9, $03200320
-                dc.l    $0325032C, $03220320, $03200320, $03200320, $03200338, $03200320
+                dc.l    $0325032C, $03220320, $03200320
+HorizTile_033454:
+                dc.l    $03200320, $03200338, $03200320
                 dc.l    $03200320, $03200339, $033A033B, $033C033D, $033E033F, $03400341
                 dc.l    $03420343, $03440345, $03460347, $0349034A, $034B034C, $034D034E
                 dc.l    $034F0350, $03520353, $03540355, $03560357, $03580359, $035B035C
@@ -26434,7 +26710,9 @@ HorizTile_032494:
                 dc.l    $036A036B, $036D036E, $036F0370, $03710372, $03730374, $03760377
                 dc.l    $03780379, $037A037B, $037C037D, $0320037E, $037F0380, $03810382
                 dc.l    $03830384, $03200320, $03200320, $03200320, $03200320, $0322032E
-                dc.l    $032F0322, $03310322, $03220320, $03850320, $03200320, $03200320
+                dc.l    $032F0322, $03310322, $03220320
+HorizTile_033514:
+                dc.l    $03850320, $03200320, $03200320
                 dc.l    $03200320, $03860387, $03200320, $03200320, $03200320, $03880389
                 dc.l    $038A038B, $03200320, $03200320, $038C038D, $038E038F, $03900391
                 dc.l    $03920320, $03930394, $03950396, $03970398, $03990320, $039A039B
@@ -26443,6 +26721,7 @@ HorizTile_032494:
                 dc.l    $03B103B2, $03B303B4, $03200320, $03B503B6, $03B703B8, $03B90320
                 dc.l    $03200320, $03200320, $03200320, $03200320, $03200320, $0325032C
                 dc.l    $032203BB, $03BC0320, $0320032C
+HorizTile_0335D4:
                 dcb.l   44, $03200320
                 dc.l    $03200322, $032E032F, $03220320, $03200320
 
@@ -27055,66 +27334,114 @@ HorizTile_033D7E:
                 dc.w    $03C0
                 dc.w    $03C0
 HorizTile_033DAE:
-                dc.w    $0003
-                dc.l    $41700003, $3EA00003, $41400003, $3E700003, $41100003
-                dc.l    $42C00003, $40E00003, $42900003, $40B00003, $42600003, $40800003
-                dc.l    $42300003, $40500003, $42000003, $40200003, $41D00003, $3FF00003
-                dc.l    $41A00003, $3FC00003, $41700003, $3F900003, $41400003, $3F600003
-                dc.l    $41100003, $3F300003, $40E00003, $3F000003, $40B00003, $3ED00003
-                dc.l    $40800003, $3EA00003, $40500003, $3E700003, $40200003, $42C00003
-                dc.l    $3FF00003, $42900003, $3FC00003, $42600003, $3F900003, $42300003
-                dc.l    $3F600003, $42000003, $3F300003, $41D00003, $3F000003, $41A00003
-                dc.w    $3ED0
+                dc.l    HorizTile_034170, HorizTile_033EA0, HorizTile_034140, HorizTile_033E70
+                dc.l    HorizTile_034110, HorizTile_0342C0, HorizTile_0340E0, HorizTile_034290
+                dc.l    HorizTile_0340B0, HorizTile_034260, HorizTile_034080, HorizTile_034230
+                dc.l    HorizTile_034050, HorizTile_034200, HorizTile_034020, HorizTile_0341D0
+                dc.l    HorizTile_033FF0, HorizTile_0341A0, HorizTile_033FC0, HorizTile_034170
+                dc.l    HorizTile_033F90, HorizTile_034140, HorizTile_033F60, HorizTile_034110
+                dc.l    HorizTile_033F30, HorizTile_0340E0, HorizTile_033F00, HorizTile_0340B0
+                dc.l    HorizTile_033ED0, HorizTile_034080, HorizTile_033EA0, HorizTile_034050
+                dc.l    HorizTile_033E70, HorizTile_034020, HorizTile_0342C0, HorizTile_033FF0
+                dc.l    HorizTile_034290, HorizTile_033FC0, HorizTile_034260, HorizTile_033F90
+                dc.l    HorizTile_034230, HorizTile_033F60, HorizTile_034200, HorizTile_033F30
+                dc.l    HorizTile_0341D0, HorizTile_033F00, HorizTile_0341A0, HorizTile_033ED0
 HorizTile_033E6E:
                 dc.w    $0303
 HorizTile_033E70:
                 dc.l    $04600460, $04600460, $04600460, $04610462, $04680468
                 dc.l    $04680468, $04680468, $0469046A, $04700471, $04720473, $04700471
-                dc.l    $04740475, $04630464, $04650466, $04670460, $04600460, $046B046C
+                dc.l    $04740475
+HorizTile_033EA0:
+                dc.l    $04630464, $04650466, $04670460, $04600460, $046B046C
                 dc.l    $046D046E, $046F0468, $04680468, $04760477, $04780479, $047A0471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_033ED0:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_033F00:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_033F30:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_033F60:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $047B047C, $047D047E, $04680468, $0470047F, $04800481, $04820483
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04840485
+                dc.l    $04720473
+HorizTile_033F90:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04840485
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_033FC0:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_033FF0:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_034020:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04860487, $04880489, $048A048B, $048C0460, $048D048E
+                dc.l    $04720473
+HorizTile_034050:
+                dc.l    $04860487, $04880489, $048A048B, $048C0460, $048D048E
                 dc.l    $048F0490, $04910492, $04930468, $04940495, $04960497, $04980499
-                dc.l    $049A0473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $049A0473
+HorizTile_034080:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_0340B0:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $049B049C, $049D049E, $049F0467, $04600460, $04A004A1
+                dc.l    $04720473
+HorizTile_0340E0:
+                dc.l    $049B049C, $049D049E, $049F0467, $04600460, $04A004A1
                 dc.l    $04A204A3, $04A404A5, $04680468, $04A604A7, $04A804A9, $04AA04AB
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_034110:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04AC04AD, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_034140:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04AE04AF, $04B004B1, $04680468, $04700471, $04B204B3, $04B404B5
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_034170:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04B604B7
+                dc.l    $04720473
+HorizTile_0341A0:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04B604B7
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_0341D0:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_034200:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_034230:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04600460, $04680468
+                dc.l    $04720473
+HorizTile_034260:
+                dc.l    $04600460, $04600460, $04600460, $04600460, $04680468
                 dc.l    $04680468, $04680468, $04680468, $04700471, $04720473, $04700471
-                dc.l    $04720473, $04600460, $04600460, $04600460, $04B804B9, $04680468
+                dc.l    $04720473
+HorizTile_034290:
+                dc.l    $04600460, $04600460, $04600460, $04B804B9, $04680468
                 dc.l    $04680468, $04680468, $04BC04BD, $04700471, $04720473, $04700471
-                dc.l    $04C204C3, $04BA04BB, $04600460, $04600460, $04600460, $04BE04BF
+                dc.l    $04C204C3
+HorizTile_0342C0:
+                dc.l    $04BA04BB, $04600460, $04600460, $04600460, $04BE04BF
                 dc.l    $04C00468, $04680468, $04680468, $04C304C4, $04C50473, $04700471
                 dc.l    $04720473
 
@@ -27306,66 +27633,109 @@ HorizTile_0349DA:
                 dc.l    $0600060A, $060B060C, $060D060E, $060F0610
                 dc.w    $064F
 HorizTile_034A0A:
-                dc.w    $0003
-                dc.l    $4DCC0003
-                dc.l    $4AFC0003, $4D9C0003, $4ACC0003, $4D6C0003, $4F1C0003, $4D3C0003
-                dc.l    $4EEC0003, $4D0C0003, $4EBC0003, $4CDC0003, $4E8C0003, $4CAC0003
-                dc.l    $4E5C0003, $4C7C0003, $4E2C0003, $4C4C0003, $4DFC0003, $4C1C0003
-                dc.l    $4DCC0003, $4BEC0003, $4D9C0003, $4BBC0003, $4D6C0003, $4B8C0003
-                dc.l    $4D3C0003, $4B5C0003, $4D0C0003, $4B2C0003, $4CDC0003, $4AFC0003
-                dc.l    $4CAC0003, $4ACC0003, $4C7C0003, $4F1C0003, $4C4C0003, $4EEC0003
-                dc.l    $4C1C0003, $4EBC0003, $4BEC0003, $4E8C0003, $4BBC0003, $4E5C0003
-                dc.l    $4B8C0003, $4E2C0003, $4B5C0003, $4DFC0003
-                dc.w    $4B2C
+                dc.l    HorizTile_034DCC, HorizTile_034AFC, HorizTile_034D9C, HorizTile_034ACC
+                dc.l    HorizTile_034D6C, HorizTile_034F1C, HorizTile_034D3C, HorizTile_034EEC
+                dc.l    HorizTile_034D0C, HorizTile_034EBC, HorizTile_034CDC, HorizTile_034E8C
+                dc.l    HorizTile_034CAC, HorizTile_034E5C, HorizTile_034C7C, HorizTile_034E2C
+                dc.l    HorizTile_034C4C, HorizTile_034DFC, HorizTile_034C1C, HorizTile_034DCC
+                dc.l    HorizTile_034BEC, HorizTile_034D9C, HorizTile_034BBC, HorizTile_034D6C
+                dc.l    HorizTile_034B8C, HorizTile_034D3C, HorizTile_034B5C, HorizTile_034D0C
+                dc.l    HorizTile_034B2C, HorizTile_034CDC, HorizTile_034AFC, HorizTile_034CAC
+                dc.l    HorizTile_034ACC, HorizTile_034C7C, HorizTile_034F1C, HorizTile_034C4C
+                dc.l    HorizTile_034EEC, HorizTile_034C1C, HorizTile_034EBC, HorizTile_034BEC
+                dc.l    HorizTile_034E8C, HorizTile_034BBC, HorizTile_034E5C, HorizTile_034B8C
+                dc.l    HorizTile_034E2C, HorizTile_034B5C, HorizTile_034DFC, HorizTile_034B2C
 HorizTile_034ACA:
                 dc.w    $0303
 HorizTile_034ACC:
                 dcb.l   7, $06A006A0
-                dc.l    $06A006A1, $06AA06AB, $06AC06AD, $06AE06AF, $06B006B1, $06A006A0
+                dc.l    $06A006A1, $06AA06AB, $06AC06AD, $06AE06AF, $06B006B1
+HorizTile_034AFC:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $06A206A3, $06A406A5, $06A606A7
-                dc.l    $06A806A9, $06B206B3, $06B406B5, $06B606B7, $06B806B9, $06A006A0
+                dc.l    $06A806A9, $06B206B3, $06B406B5, $06B606B7, $06B806B9
+HorizTile_034B2C:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $06BA06BB, $06A006A0, $06A006BC
                 dc.l    $06BD06A0, $06BE06BF, $06C006C1, $06C206C3, $06C406C5
+HorizTile_034B5C:
                 dcb.l   8, $06A006A0
-                dc.l    $06C606C7, $06C806C9, $06CA06CB, $06CC06CD, $06A006A0, $06A006A0
+                dc.l    $06C606C7, $06C806C9, $06CA06CB, $06CC06CD
+HorizTile_034B8C:
+                dc.l    $06A006A0, $06A006A0
                 dc.l    $06A006A0, $06A006A0, $07400740, $07400741, $07420743, $07440745
-                dc.l    $074B074C, $074D074E, $074F0750, $07510752, $06A006A0, $06A006A0
+                dc.l    $074B074C, $074D074E, $074F0750, $07510752
+HorizTile_034BBC:
+                dc.l    $06A006A0, $06A006A0
                 dc.l    $06A006A0, $06A006A0, $07460747, $07480749, $074A0740, $07400740
                 dc.l    $07530754, $07550756, $07570758, $0759075A
+HorizTile_034BEC:
                 dcb.l   7, $06A006A0
-                dc.l    $06CE06A0, $06D306D4, $06C806C9, $06D506D6, $06D706D8, $06A006A0
+                dc.l    $06CE06A0, $06D306D4, $06C806C9, $06D506D6, $06D706D8
+HorizTile_034C1C:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $06CF06D0, $06A006A0, $06A006A0
-                dc.l    $06D106D2, $06D906DA, $06DB06DC, $06DD06DE, $06DF06E0, $06A006A0
+                dc.l    $06D106D2, $06D906DA, $06DB06DC, $06DD06DE, $06DF06E0
+HorizTile_034C4C:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $06E106E2, $06E306E4, $06E506E6
-                dc.l    $06E706E8, $06F106F2, $06F306F4, $06F506F6, $06F706F8, $06A006A0
+                dc.l    $06E706E8, $06F106F2, $06F306F4, $06F506F6, $06F706F8
+HorizTile_034C7C:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $06E906EA, $06EB06EC, $06ED06EE
-                dc.l    $06EF06F0, $06F906FA, $06FB06FC, $06FD06FE, $06FF0700, $06A006A0
+                dc.l    $06EF06F0, $06F906FA, $06FB06FC, $06FD06FE, $06FF0700
+HorizTile_034CAC:
+                dc.l    $06A006A0
                 dc.l    $075B0740, $07400740, $07400740, $070106A0, $07610762, $07630764
-                dc.l    $07640765, $07020703, $076E076F, $07700771, $07710772, $0740075C
+                dc.l    $07640765, $07020703, $076E076F, $07700771, $07710772
+HorizTile_034CDC:
+                dc.l    $0740075C
                 dc.l    $07400740, $075D075E, $075F0760, $07660767, $07680769, $076A076B
-                dc.l    $076C076D, $07730774, $07750776, $07770778, $0779077A, $0740077B
+                dc.l    $076C076D, $07730774, $07750776, $07770778, $0779077A
+HorizTile_034D0C:
+                dc.l    $0740077B
                 dc.l    $0740077C, $07400740, $07400740, $07400780, $07810782, $07830784
-                dc.l    $07850786, $078F0790, $07910792, $07930794, $07950796, $07400740
+                dc.l    $07850786, $078F0790, $07910792, $07930794, $07950796
+HorizTile_034D3C:
+                dc.l    $07400740
                 dc.l    $077D0740, $077E077F, $07400740, $07870788, $0789078A, $078B078C
-                dc.l    $078D078E, $07970798, $0799079A, $079B079C, $079D079E, $0740079F
+                dc.l    $078D078E, $07970798, $0799079A, $079B079C, $079D079E
+HorizTile_034D6C:
+                dc.l    $0740079F
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $07A007A1, $06A00704, $070506A0
-                dc.l    $07060707, $07A207A3, $070C070D, $070E070F, $07100711, $06A006A0
+                dc.l    $07060707, $07A207A3, $070C070D, $070E070F, $07100711
+HorizTile_034D9C:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $070806A0, $06A006A0, $0709070A
-                dc.l    $070B06A0, $07120713, $07140715, $07160717, $07180719, $06A006A0
+                dc.l    $070B06A0, $07120713, $07140715, $07160717, $07180719
+HorizTile_034DCC:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $071A071B, $06E306E4, $06E506E6
-                dc.l    $06E706E8, $071C071D, $06F306F4, $06F506F6, $06F706F8, $06A006A0
+                dc.l    $06E706E8, $071C071D, $06F306F4, $06F506F6, $06F706F8
+HorizTile_034DFC:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $06E906EA, $06EB06EC, $06ED06EE
-                dc.l    $06EF06A0, $06F906FA, $06FB06FC, $06FD06FE, $06FF071E, $06A006A0
+                dc.l    $06EF06A0, $06F906FA, $06FB06FC, $06FD06FE, $06FF071E
+HorizTile_034E2C:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $06A006A0, $06A006A1, $06A206A3
-                dc.l    $06A406A5, $070206AF, $06B006B1, $06B206B3, $06B406B5, $06A006A0
+                dc.l    $06A406A5, $070206AF, $06B006B1, $06B206B3, $06B406B5
+HorizTile_034E5C:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $06A606A7, $06A806A9, $06BA06BB
                 dc.l    $06A006A0, $06B606B7, $06B806B9, $06BE06BF, $06C006C1
+HorizTile_034E8C:
                 dcb.l   7, $06A006A0
                 dc.l    $06BC06BD, $06AA06AB, $06AC06AD, $06AE06C2, $06C306C4
+HorizTile_034EBC:
                 dcb.l   7, $06A006A0
-                dc.l    $071F0720, $06C506C6, $06C706C8, $06C906D5, $06D606D7, $06A006A0
+                dc.l    $071F0720, $06C506C6, $06C706C8, $06C906D5, $06D606D7
+HorizTile_034EEC:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $072106CF, $06D006A0, $06A006A0
-                dc.l    $06A006D1, $06D806D9, $06DA06DB, $06DC06DD, $06DE06DF, $06A006A0
+                dc.l    $06A006D1, $06D806D9, $06DA06DB, $06DC06DD, $06DE06DF
+HorizTile_034F1C:
+                dc.l    $06A006A0
                 dc.l    $06A006A0, $06A006A0, $06A006A0, $06D206A0, $06A006A0, $06A006A0
                 dc.l    $06A006A0, $06E00722, $07230724, $07250726, $07270728
 
@@ -27589,52 +27959,93 @@ HorizTile_035446:
                 dc.l    $084C084D, $082E083C, $084E07E8
                 dc.w    $07E8
 HorizTile_035466:
-                dc.w    $0003
-                dc.l    $57280003, $55480003
-                dc.l    $57080003, $55280003, $56E80003, $58080003, $56C80003, $57E80003
-                dc.l    $56A80003, $57C80003, $56880003, $57A80003, $56680003, $57880003
-                dc.l    $56480003, $57680003, $56280003, $57480003, $56080003, $57280003
-                dc.l    $55E80003, $57080003, $55C80003, $56E80003, $55A80003, $56C80003
-                dc.l    $55880003, $56A80003, $55680003, $56880003, $55480003, $56680003
-                dc.l    $55280003, $56480003, $58080003, $56280003, $57E80003, $56080003
-                dc.l    $57C80003, $55E80003, $57A80003, $55C80003, $57880003, $55A80003
-                dc.l    $57680003, $55880003, $57480003
-                dc.w    $5568
+                dc.l    HorizTile_035728, HorizTile_035548, HorizTile_035708, HorizTile_035528
+                dc.l    HorizTile_0356E8, HorizTile_035808, HorizTile_0356C8, HorizTile_0357E8
+                dc.l    HorizTile_0356A8, HorizTile_0357C8, HorizTile_035688, HorizTile_0357A8
+                dc.l    HorizTile_035668, HorizTile_035788, HorizTile_035648, HorizTile_035768
+                dc.l    HorizTile_035628, HorizTile_035748, HorizTile_035608, HorizTile_035728
+                dc.l    HorizTile_0355E8, HorizTile_035708, HorizTile_0355C8, HorizTile_0356E8
+                dc.l    HorizTile_0355A8, HorizTile_0356C8, HorizTile_035588, HorizTile_0356A8
+                dc.l    HorizTile_035568, HorizTile_035688, HorizTile_035548, HorizTile_035668
+                dc.l    HorizTile_035528, HorizTile_035648, HorizTile_035808, HorizTile_035628
+                dc.l    HorizTile_0357E8, HorizTile_035608, HorizTile_0357C8, HorizTile_0355E8
+                dc.l    HorizTile_0357A8, HorizTile_0355C8, HorizTile_035788, HorizTile_0355A8
+                dc.l    HorizTile_035768, HorizTile_035588, HorizTile_035748, HorizTile_035568
 HorizTile_035526:
                 dc.w    $0302
 HorizTile_035528:
                 dcb.l   7, $08600860
-                dc.l    $08600861, $08600860, $08600860, $08600860, $08600860, $08620863
-                dc.l    $08640865, $08660867, $08680869, $08600860, $08600860, $08600860
-                dc.l    $08600860, $086A086B, $086C086D, $086E086F, $08700871, $08600860
+                dc.l    $08600861
+HorizTile_035548:
+                dc.l    $08600860, $08600860, $08600860, $08600860, $08620863
+                dc.l    $08640865, $08660867, $08680869
+HorizTile_035568:
+                dc.l    $08600860, $08600860, $08600860
+                dc.l    $08600860, $086A086B, $086C086D, $086E086F, $08700871
+HorizTile_035588:
+                dc.l    $08600860
                 dc.l    $08600860, $08600860, $08600860, $08720873, $08740875, $08760877
                 dc.l    $08780879
+HorizTile_0355A8:
                 dcb.l   6, $08600860
-                dc.l    $08610861, $087A087B, $08600860, $08600860, $08600860, $08600860
-                dc.l    $087C087D, $087E087F, $08800881, $08820883, $08600860, $08600860
+                dc.l    $08610861, $087A087B
+HorizTile_0355C8:
+                dc.l    $08600860, $08600860, $08600860, $08600860
+                dc.l    $087C087D, $087E087F, $08800881, $08820883
+HorizTile_0355E8:
+                dc.l    $08600860, $08600860
                 dc.l    $08600860, $08600860, $08840885, $087F0880, $08810882, $08830884
+HorizTile_035608:
                 dc.l    $08600860, $08600860, $08600860, $08600860, $08850886, $08870888
-                dc.l    $0889088A, $088B0879, $08600860, $08600860, $08600860, $08600860
-                dc.l    $08610862, $08630864, $08650866, $08670868, $08600860, $08600860
+                dc.l    $0889088A, $088B0879
+HorizTile_035628:
+                dc.l    $08600860, $08600860, $08600860, $08600860
+                dc.l    $08610862, $08630864, $08650866, $08670868
+HorizTile_035648:
+                dc.l    $08600860, $08600860
                 dc.l    $08600860, $08600860, $0869086A, $086B086C, $086D086E, $086F088C
+HorizTile_035668:
                 dc.l    $08600860, $08600860, $08600860, $0860088D, $08930894, $08750895
-                dc.l    $08960897, $08980899, $088E088F, $08900891, $08920860, $08600860
-                dc.l    $0899089A, $089B0899, $0899089C, $089D0860, $08600860, $08600860
+                dc.l    $08960897, $08980899
+HorizTile_035688:
+                dc.l    $088E088F, $08900891, $08920860, $08600860
+                dc.l    $0899089A, $089B0899, $0899089C, $089D0860
+HorizTile_0356A8:
+                dc.l    $08600860, $08600860
                 dc.l    $08600860, $08600860, $0861087A, $087B087C, $087D087E, $08740875
+HorizTile_0356C8:
                 dc.l    $08600860, $08600860, $0860089E, $089F08A0, $08760877, $08780879
-                dc.l    $08A108A2, $08A308A4, $08600860, $08600860, $08600860, $08600860
-                dc.l    $08A50861, $086108A6, $086308A7, $08A808A9, $08600860, $08600860
+                dc.l    $08A108A2, $08A308A4
+HorizTile_0356E8:
+                dc.l    $08600860, $08600860, $08600860, $08600860
+                dc.l    $08A50861, $086108A6, $086308A7, $08A808A9
+HorizTile_035708:
+                dc.l    $08600860, $08600860
                 dc.l    $08600860, $08600860, $08750895, $08AA08AB, $08AC0879
-                dcb.l   7, $08600860
-                dc.l    $08610861, $086108AD, $08600860, $08600860, $08600860, $08600860
-                dc.l    $086308AE, $08AF08B0, $08B108B2, $08B308B4, $08600860, $08600860
+                dcb.l   1, $08600860
+HorizTile_035728:
+                dcb.l   6, $08600860
+                dc.l    $08610861, $086108AD
+HorizTile_035748:
+                dc.l    $08600860, $08600860, $08600860, $08600860
+                dc.l    $086308AE, $08AF08B0, $08B108B2, $08B308B4
+HorizTile_035768:
+                dc.l    $08600860, $08600860
                 dc.l    $08600860, $08600860, $087F0880, $08810882, $08830884, $088508B5
+HorizTile_035788:
                 dc.l    $08600860, $08600860, $08600860, $08600860, $087408B6, $08B708B8
-                dc.l    $08B908BA, $08790860, $08600860, $08600860, $08600860, $08600860
-                dc.l    $08600860, $08610861, $087A087B, $087C087D, $08600860, $08600860
+                dc.l    $08B908BA, $08790860
+HorizTile_0357A8:
+                dc.l    $08600860, $08600860, $08600860, $08600860
+                dc.l    $08600860, $08610861, $087A087B, $087C087D
+HorizTile_0357C8:
+                dc.l    $08600860, $08600860
                 dc.l    $08600860, $08600860, $08BB0870, $08710872, $08730874, $08750876
+HorizTile_0357E8:
                 dc.l    $08600860, $08600860, $08600860, $08600860, $08770878, $08790861
-                dc.l    $08BC08BD, $08BE08BF, $08600860, $08600860, $08600860, $08600860
+                dc.l    $08BC08BD, $08BE08BF
+HorizTile_035808:
+                dc.l    $08600860, $08600860, $08600860, $08600860
                 dc.l    $08660886, $08870888, $0889088A, $088B0879
 
 HorizonDesc_LayerA_5:                                      ; XREF: $015B1E
@@ -27826,68 +28237,101 @@ HorizTile_035D22:
                 dc.l    $08C008C0, $08C008C0, $08C00928, $0929092A, $092B092C, $092D092E
                 dc.w    $092F
 HorizTile_035D42:
-                dc.w    $0003
-                dc.l    $61040003, $5E340003, $60D40003, $5E040003, $60A40003
-                dc.l    $62540003, $60740003, $62240003, $60440003, $61F40003, $60140003
-                dc.l    $61C40003, $5FE40003, $61940003, $5FB40003, $61640003, $5F840003
-                dc.l    $61340003, $5F540003, $61040003, $5F240003, $60D40003, $5EF40003
-                dc.l    $60A40003, $5EC40003, $60740003, $5E940003, $60440003, $5E640003
-                dc.l    $60140003, $5E340003, $5FE40003, $5E040003, $5FB40003, $62540003
-                dc.l    $5F840003, $62240003, $5F540003, $61F40003, $5F240003, $61C40003
-                dc.l    $5EF40003, $61940003, $5EC40003, $61640003, $5E940003, $61340003
-                dc.w    $5E64
+                dc.l    HorizTile_036104, HorizTile_035E34, HorizTile_0360D4, HorizTile_035E04
+                dc.l    HorizTile_0360A4, HorizTile_036254, HorizTile_036074, HorizTile_036224
+                dc.l    HorizTile_036044, HorizTile_0361F4, HorizTile_036014, HorizTile_0361C4
+                dc.l    HorizTile_035FE4, HorizTile_036194, HorizTile_035FB4, HorizTile_036164
+                dc.l    HorizTile_035F84, HorizTile_036134, HorizTile_035F54, HorizTile_036104
+                dc.l    HorizTile_035F24, HorizTile_0360D4, HorizTile_035EF4, HorizTile_0360A4
+                dc.l    HorizTile_035EC4, HorizTile_036074, HorizTile_035E94, HorizTile_036044
+                dc.l    HorizTile_035E64, HorizTile_036014, HorizTile_035E34, HorizTile_035FE4
+                dc.l    HorizTile_035E04, HorizTile_035FB4, HorizTile_036254, HorizTile_035F84
+                dc.l    HorizTile_036224, HorizTile_035F54, HorizTile_0361F4, HorizTile_035F24
+                dc.l    HorizTile_0361C4, HorizTile_035EF4, HorizTile_036194, HorizTile_035EC4
+                dc.l    HorizTile_036164, HorizTile_035E94, HorizTile_036134, HorizTile_035E64
 HorizTile_035E02:
                 dc.w    $0303
 HorizTile_035E04:
                 dc.l    $09400940, $09400940, $09400940, $09400940, $09400940
                 dc.l    $09400941, $09400940, $09400942, $09440945, $09460947, $09480949
                 dc.l    $094A094B
+HorizTile_035E34:
                 dcb.l   6, $09400940
                 dc.l    $09430940, $09400940, $094C094D, $094E094F, $09500951, $09520953
+HorizTile_035E64:
                 dc.l    $09400940, $09400940, $09400940, $09400940, $09400940, $09540940
                 dc.l    $09400940, $09550956, $095B095C, $095D095E, $095F0960, $09610962
+HorizTile_035E94:
                 dc.l    $09400940, $09400940, $09400940, $09400940, $09570940, $09400958
                 dc.l    $09400959, $0940095A, $09630964, $09650966, $09670968, $0969096A
+HorizTile_035EC4:
                 dc.l    $09400940, $09400940, $09400940, $09400940, $09400940, $096B096C
                 dc.l    $096D096E, $096F0970, $0979097A, $097B097C, $097D097E, $097F0980
+HorizTile_035EF4:
                 dc.l    $09400940, $09400940, $09400940, $09400940, $09710972, $09730974
                 dc.l    $09750976, $09770978, $09810982, $09830984, $09850986, $09870988
+HorizTile_035F24:
                 dc.l    $09400940, $09400940, $09400940, $09400940, $0989098A, $098B098C
                 dc.l    $098D098E, $0940098F, $09970998, $0999099A, $099B099C, $099D099E
+HorizTile_035F54:
                 dc.l    $09400940, $09400940, $09400940, $09400940, $09900991, $09920993
                 dc.l    $09940995, $09960940, $099F09A0, $09A109A2, $09A309A4, $09A509A6
+HorizTile_035F84:
                 dcb.l   8, $09400940
                 dc.l    $09460947, $09480949, $094A09A7, $09A80940
+HorizTile_035FB4:
                 dcb.l   8, $09400940
                 dc.l    $09A909AA, $09AB0940, $09AC0940, $09AD09AE
+HorizTile_035FE4:
                 dcb.l   8, $09400940
                 dc.l    $09AF09B0, $09400940, $094009B1, $094B094C
+HorizTile_036014:
                 dcb.l   8, $09400940
                 dc.l    $094D094E, $094F09B2
-                dcb.l   7, $09400940
+                dcb.l   2, $09400940
+HorizTile_036044:
+                dcb.l   5, $09400940
                 dc.l    $09400941, $09400940, $09400942, $09440945, $09460947, $09480949
                 dc.l    $094A094B
+HorizTile_036074:
                 dcb.l   6, $09400940
                 dc.l    $096B096C, $096D096E, $094C094D, $0979097A, $097B097C, $097D097E
+HorizTile_0360A4:
                 dc.l    $09400940, $09400940, $09400940, $09400940, $098D098E, $09400940
                 dc.l    $09400940, $09400940, $099B099C, $096409AB, $09AD09AE, $09AF09B0
+HorizTile_0360D4:
                 dcb.l   8, $09400940
                 dc.l    $09A909AA, $09AB0940
-                dcb.l   10, $09400940
-                dc.l    $094009AC, $09480949, $094A094A, $09A709A8, $09400940, $094009B3
+                dcb.l   2, $09400940
+HorizTile_036104:
+                dcb.l   8, $09400940
+                dc.l    $094009AC, $09480949, $094A094A, $09A709A8
+HorizTile_036134:
+                dc.l    $09400940, $094009B3
                 dc.l    $09B40940, $09B509B6, $09400940, $094009B7, $09B809B9, $09BA09BB
-                dc.l    $094009BC, $09BD09BE, $09BF09C0, $09C109C2, $09C309C4, $09C50940
+                dc.l    $094009BC, $09BD09BE, $09BF09C0, $09C109C2
+HorizTile_036164:
+                dc.l    $09C309C4, $09C50940
                 dc.l    $09400940, $09400940, $09C609C7, $09C809C9, $09CA09CB, $09CC09CD
                 dc.l    $09CE09CF, $09D009D1, $09D209D3, $09D409D5
+HorizTile_036194:
                 dcb.l   6, $09400940
                 dc.l    $09430940, $09400940, $09D60940, $094E094F, $095009AC
-                dcb.l   6, $09400940
+                dcb.l   1, $09400940
+HorizTile_0361C4:
+                dcb.l   5, $09400940
                 dc.l    $09540940, $09400940, $098C098D, $095B095C, $095D095E, $095F0960
-                dc.l    $099A099B, $09400940, $09400940, $09400940, $09400940, $098E0940
+                dc.l    $099A099B
+HorizTile_0361F4:
+                dc.l    $09400940, $09400940, $09400940, $09400940, $098E0940
                 dc.l    $098F0990, $09550956, $09570940, $099C099D, $099E099F, $09610962
-                dc.l    $09630964, $09400940, $09400940, $09400940, $09400940, $09400958
+                dc.l    $09630964
+HorizTile_036224:
+                dc.l    $09400940, $09400940, $09400940, $09400940, $09400958
                 dc.l    $096F0970, $09710972, $09730974, $09650966, $097F0980, $09810982
-                dc.l    $09830984, $09400940, $09400940, $09400940, $09400940, $098D098E
+                dc.l    $09830984
+HorizTile_036254:
+                dc.l    $09400940, $09400940, $09400940, $09400940, $098D098E
                 dc.l    $094009CD, $09400940, $09400940, $099B099C, $096409D5, $09D60940
                 dc.l    $09400940
 
@@ -28072,50 +28516,91 @@ HorizTile_03677E:
                 dc.l    $0C400C40, $0C400C9B, $0C9C0C9D, $0C9E0C41, $0C420C43
                 dc.w    $0C44
 HorizTile_03679E:
-                dc.w    $0003
-                dc.l    $6A600003, $68800003, $6A400003, $68600003, $6A200003, $6B400003
-                dc.l    $6A000003, $6B200003, $69E00003, $6B000003, $69C00003, $6AE00003
-                dc.l    $69A00003, $6AC00003, $69800003, $6AA00003, $69600003, $6A800003
-                dc.l    $69400003, $6A600003, $69200003, $6A400003, $69000003, $6A200003
-                dc.l    $68E00003, $6A000003, $68C00003, $69E00003, $68A00003, $69C00003
-                dc.l    $68800003, $69A00003, $68600003, $69800003, $6B400003, $69600003
-                dc.l    $6B200003, $69400003, $6B000003, $69200003, $6AE00003, $69000003
-                dc.l    $6AC00003, $68E00003, $6AA00003, $68C00003, $6A800003
-                dc.w    $68A0
+                dc.l    HorizTile_036A60, HorizTile_036880, HorizTile_036A40, HorizTile_036860
+                dc.l    HorizTile_036A20, HorizTile_036B40, HorizTile_036A00, HorizTile_036B20
+                dc.l    HorizTile_0369E0, HorizTile_036B00, HorizTile_0369C0, HorizTile_036AE0
+                dc.l    HorizTile_0369A0, HorizTile_036AC0, HorizTile_036980, HorizTile_036AA0
+                dc.l    HorizTile_036960, HorizTile_036A80, HorizTile_036940, HorizTile_036A60
+                dc.l    HorizTile_036920, HorizTile_036A40, HorizTile_036900, HorizTile_036A20
+                dc.l    HorizTile_0368E0, HorizTile_036A00, HorizTile_0368C0, HorizTile_0369E0
+                dc.l    HorizTile_0368A0, HorizTile_0369C0, HorizTile_036880, HorizTile_0369A0
+                dc.l    HorizTile_036860, HorizTile_036980, HorizTile_036B40, HorizTile_036960
+                dc.l    HorizTile_036B20, HorizTile_036940, HorizTile_036B00, HorizTile_036920
+                dc.l    HorizTile_036AE0, HorizTile_036900, HorizTile_036AC0, HorizTile_0368E0
+                dc.l    HorizTile_036AA0, HorizTile_0368C0, HorizTile_036A80, HorizTile_0368A0
 HorizTile_03685E:
                 dc.w    $0302
 HorizTile_036860:
                 dc.l    $0CA00CA0, $0CA00CA0, $0CA00CA0, $0CA10CA2, $0CA80CA9, $0CAA0CAB
-                dc.l    $0CAC0CAD, $0CAE0CAF, $0CA30CA4, $0CA50CA0, $0CA00CA0, $0CA00CA0
-                dc.l    $0CB00CB1, $0CB20CB3, $0CB40CB5, $0CB60CB7, $0CA60CA7, $0CA00CA0
+                dc.l    $0CAC0CAD, $0CAE0CAF
+HorizTile_036880:
+                dc.l    $0CA30CA4, $0CA50CA0, $0CA00CA0, $0CA00CA0
+                dc.l    $0CB00CB1, $0CB20CB3, $0CB40CB5, $0CB60CB7
+HorizTile_0368A0:
+                dc.l    $0CA60CA7, $0CA00CA0
                 dc.l    $0CA00CA0, $0CA00CBC, $0CB80CB9, $0CBA0CBB, $0CC30CAA, $0CC40CC5
+HorizTile_0368C0:
                 dc.l    $0CBD0CBE, $0CA30CA4, $0CA50CA0, $0CBF0CC0, $0CC60CAF, $0CB00CB1
-                dc.l    $0CC70CC8, $0CC90CCA, $0CC10CA0, $0CA60CA7, $0CA00CC2, $0CA00CA0
-                dc.l    $0CCB0CCC, $0CB80CB9, $0CCD0CCE, $0CAA0CCF, $0CA00CA0, $0CA00CA0
+                dc.l    $0CC70CC8, $0CC90CCA
+HorizTile_0368E0:
+                dc.l    $0CC10CA0, $0CA60CA7, $0CA00CC2, $0CA00CA0
+                dc.l    $0CCB0CCC, $0CB80CB9, $0CCD0CCE, $0CAA0CCF
+HorizTile_036900:
+                dc.l    $0CA00CA0, $0CA00CA0
                 dc.l    $0CA00CA0, $0CA10CA2, $0CA80CA9, $0CAA0CAB, $0CAC0CAD, $0CAE0CAF
+HorizTile_036920:
                 dc.l    $0CBD0CBE, $0CA30CA4, $0CA50CA0, $0CBF0CC0, $0CC60CAF, $0CB00CB1
-                dc.l    $0CC70CC8, $0CC90CCA, $0CC10CA0, $0CA60CA7, $0CA00CC2, $0CA00CA0
-                dc.l    $0CCB0CCC, $0CB80CB9, $0CCD0CCE, $0CAA0CCF, $0CA00CA0, $0CA00CA0
+                dc.l    $0CC70CC8, $0CC90CCA
+HorizTile_036940:
+                dc.l    $0CC10CA0, $0CA60CA7, $0CA00CC2, $0CA00CA0
+                dc.l    $0CCB0CCC, $0CB80CB9, $0CCD0CCE, $0CAA0CCF
+HorizTile_036960:
+                dc.l    $0CA00CA0, $0CA00CA0
                 dc.l    $0CA00CA0, $0CA10CA2, $0CA80CA9, $0CAA0CAB, $0CAC0CAD, $0CAE0CAF
+HorizTile_036980:
                 dc.l    $0CA30CA4, $0CA50CA0, $0CA00CA0, $0CA00CA0, $0CB00CB1, $0CB20CB3
-                dc.l    $0CB40CB5, $0CB60CB7, $0CA60CA7, $0CA00CA0, $0CA00CA0, $0CA00CBC
-                dc.l    $0CB80CB9, $0CBA0CBB, $0CC30CAA, $0CC40CC5, $0CBD0CBE, $0CA30CA4
+                dc.l    $0CB40CB5, $0CB60CB7
+HorizTile_0369A0:
+                dc.l    $0CA60CA7, $0CA00CA0, $0CA00CA0, $0CA00CBC
+                dc.l    $0CB80CB9, $0CBA0CBB, $0CC30CAA, $0CC40CC5
+HorizTile_0369C0:
+                dc.l    $0CBD0CBE, $0CA30CA4
                 dc.l    $0CA50CA0, $0CBF0CC0, $0CC60CAF, $0CB00CB1, $0CC70CC8, $0CC90CCA
+HorizTile_0369E0:
                 dc.l    $0CC10CA0, $0CA60CA7, $0CA00CC2, $0CA00CA0, $0CCB0CCC, $0CB80CB9
-                dc.l    $0CCD0CCE, $0CAA0CCF, $0CA00CA0, $0CA00CA0, $0CA00CA0, $0CA10CA2
-                dc.l    $0CA80CA9, $0CAA0CAB, $0CAC0CAD, $0CAE0CAF, $0CBD0CBE, $0CA30CA4
+                dc.l    $0CCD0CCE, $0CAA0CCF
+HorizTile_036A00:
+                dc.l    $0CA00CA0, $0CA00CA0, $0CA00CA0, $0CA10CA2
+                dc.l    $0CA80CA9, $0CAA0CAB, $0CAC0CAD, $0CAE0CAF
+HorizTile_036A20:
+                dc.l    $0CBD0CBE, $0CA30CA4
                 dc.l    $0CA50CA0, $0CBF0CC0, $0CC60CAF, $0CB00CB1, $0CC70CC8, $0CC90CCA
+HorizTile_036A40:
                 dc.l    $0CC10CA0, $0CA60CA7, $0CA00CC2, $0CA00CA0, $0CCB0CCC, $0CB80CB9
-                dc.l    $0CCD0CCE, $0CAA0CCF, $0CA00CA0, $0CA00CA0, $0CA00CA0, $0CA10CA2
-                dc.l    $0CA80CA9, $0CAA0CAB, $0CAC0CAD, $0CAE0CAF, $0CA30CA4, $0CA50CA0
+                dc.l    $0CCD0CCE, $0CAA0CCF
+HorizTile_036A60:
+                dc.l    $0CA00CA0, $0CA00CA0, $0CA00CA0, $0CA10CA2
+                dc.l    $0CA80CA9, $0CAA0CAB, $0CAC0CAD, $0CAE0CAF
+HorizTile_036A80:
+                dc.l    $0CA30CA4, $0CA50CA0
                 dc.l    $0CA00CA0, $0CA00CA0, $0CB00CB1, $0CB20CB3, $0CB40CB5, $0CB60CB7
+HorizTile_036AA0:
                 dc.l    $0CA60CA7, $0CA00CA0, $0CA00CA0, $0CA00CBC, $0CB80CB9, $0CBA0CBB
-                dc.l    $0CC30CAA, $0CC40CC5, $0CBD0CBE, $0CA30CA4, $0CA50CA0, $0CBF0CC0
-                dc.l    $0CC60CAF, $0CB00CB1, $0CC70CC8, $0CC90CCA, $0CC10CA0, $0CA60CA7
+                dc.l    $0CC30CAA, $0CC40CC5
+HorizTile_036AC0:
+                dc.l    $0CBD0CBE, $0CA30CA4, $0CA50CA0, $0CBF0CC0
+                dc.l    $0CC60CAF, $0CB00CB1, $0CC70CC8, $0CC90CCA
+HorizTile_036AE0:
+                dc.l    $0CC10CA0, $0CA60CA7
                 dc.l    $0CA00CC2, $0CA00CA0, $0CCB0CCC, $0CB80CB9, $0CCD0CCE, $0CAA0CCF
+HorizTile_036B00:
                 dc.l    $0CA00CA0, $0CA00CA0, $0CA00CA0, $0CA10CA2, $0CA80CA9, $0CAA0CAB
-                dc.l    $0CAC0CAD, $0CAE0CAF, $0CBD0CBE, $0CA30CA4, $0CA50CA0, $0CBF0CC0
-                dc.l    $0CC60CAF, $0CB00CB1, $0CC70CC8, $0CC90CCA, $0CC10CA0, $0CA60CA7
+                dc.l    $0CAC0CAD, $0CAE0CAF
+HorizTile_036B20:
+                dc.l    $0CBD0CBE, $0CA30CA4, $0CA50CA0, $0CBF0CC0
+                dc.l    $0CC60CAF, $0CB00CB1, $0CC70CC8, $0CC90CCA
+HorizTile_036B40:
+                dc.l    $0CC10CA0, $0CA60CA7
                 dc.l    $0CA00CC2, $0CA00CA0, $0CCB0CCC, $0CB80CB9, $0CCD0CCE, $0CAA0CCF
 
 HorizonDesc_LayerA_7:                                      ; XREF: $015AEA, $015AFE, $015B06, $015B12
@@ -28277,52 +28762,91 @@ HorizTile_036E6A:
                 dc.l    $0D040D05, $0D060D05, $0D060D01
                 dc.w    $0D02
 HorizTile_036E7A:
-                dc.w    $0003
-                dc.l    $713C0003, $6F5C0003
-                dc.l    $711C0003, $6F3C0003, $70FC0003, $721C0003, $70DC0003, $71FC0003
-                dc.l    $70BC0003, $71DC0003, $709C0003, $71BC0003, $707C0003, $719C0003
-                dc.l    $705C0003, $717C0003, $703C0003, $715C0003, $701C0003, $713C0003
-                dc.l    $6FFC0003, $711C0003, $6FDC0003, $70FC0003, $6FBC0003, $70DC0003
-                dc.l    $6F9C0003, $70BC0003, $6F7C0003, $709C0003, $6F5C0003, $707C0003
-                dc.l    $6F3C0003, $705C0003, $721C0003, $703C0003, $71FC0003, $701C0003
-                dc.l    $71DC0003, $6FFC0003, $71BC0003, $6FDC0003, $719C0003, $6FBC0003
-                dc.l    $717C0003, $6F9C0003, $715C0003
-                dc.w    $6F7C
+                dc.l    HorizTile_03713C, HorizTile_036F5C, HorizTile_03711C, HorizTile_036F3C
+                dc.l    HorizTile_0370FC, HorizTile_03721C, HorizTile_0370DC, HorizTile_0371FC
+                dc.l    HorizTile_0370BC, HorizTile_0371DC, HorizTile_03709C, HorizTile_0371BC
+                dc.l    HorizTile_03707C, HorizTile_03719C, HorizTile_03705C, HorizTile_03717C
+                dc.l    HorizTile_03703C, HorizTile_03715C, HorizTile_03701C, HorizTile_03713C
+                dc.l    HorizTile_036FFC, HorizTile_03711C, HorizTile_036FDC, HorizTile_0370FC
+                dc.l    HorizTile_036FBC, HorizTile_0370DC, HorizTile_036F9C, HorizTile_0370BC
+                dc.l    HorizTile_036F7C, HorizTile_03709C, HorizTile_036F5C, HorizTile_03707C
+                dc.l    HorizTile_036F3C, HorizTile_03705C, HorizTile_03721C, HorizTile_03703C
+                dc.l    HorizTile_0371FC, HorizTile_03701C, HorizTile_0371DC, HorizTile_036FFC
+                dc.l    HorizTile_0371BC, HorizTile_036FDC, HorizTile_03719C, HorizTile_036FBC
+                dc.l    HorizTile_03717C, HorizTile_036F9C, HorizTile_03715C, HorizTile_036F7C
 HorizTile_036F3A:
                 dc.w    $0302
 HorizTile_036F3C:
                 dc.l    $0D200D21, $0D220D23
                 dc.l    $0D200D20, $0D200D20, $0D2C0D2D, $0D2E0D2F, $0D300D31, $0D2C0D32
+HorizTile_036F5C:
                 dc.l    $0D240D25, $0D260D27, $0D210D28, $0D290D2A, $0D330D34, $0D350D36
-                dc.l    $0D2D0D37, $0D380D39, $0D220D2B, $0D200D20, $0D200D20, $0D200D28
-                dc.l    $0D2E0D3A, $0D3B0D31, $0D300D2C, $0D320D37, $0D290D2B, $0D200D28
+                dc.l    $0D2D0D37, $0D380D39
+HorizTile_036F7C:
+                dc.l    $0D220D2B, $0D200D20, $0D200D20, $0D200D28
+                dc.l    $0D2E0D3A, $0D3B0D31, $0D300D2C, $0D320D37
+HorizTile_036F9C:
+                dc.l    $0D290D2B, $0D200D28
                 dc.l    $0D290D2A, $0D220D25, $0D380D3A, $0D3B0D37, $0D380D39, $0D2E0D34
+HorizTile_036FBC:
                 dc.l    $0D260D27, $0D210D3C, $0D3D0D3E, $0D3F0D40, $0D350D36, $0D2D0D41
-                dc.l    $0D420D43, $0D440D45, $0D220D2B, $0D200D20, $0D200D20, $0D200D28
-                dc.l    $0D2E0D3A, $0D3B0D31, $0D300D2C, $0D320D37, $0D290D2B, $0D200D28
+                dc.l    $0D420D43, $0D440D45
+HorizTile_036FDC:
+                dc.l    $0D220D2B, $0D200D20, $0D200D20, $0D200D28
+                dc.l    $0D2E0D3A, $0D3B0D31, $0D300D2C, $0D320D37
+HorizTile_036FFC:
+                dc.l    $0D290D2B, $0D200D28
                 dc.l    $0D290D2A, $0D220D25, $0D380D3A, $0D3B0D37, $0D380D39, $0D2E0D34
+HorizTile_03701C:
                 dc.l    $0D260D27, $0D210D3C, $0D3D0D3E, $0D3F0D40, $0D350D36, $0D2D0D41
-                dc.l    $0D420D43, $0D440D45, $0D200D21, $0D220D23, $0D200D20, $0D200D20
-                dc.l    $0D2C0D2D, $0D2E0D2F, $0D300D31, $0D2C0D32, $0D240D25, $0D260D27
+                dc.l    $0D420D43, $0D440D45
+HorizTile_03703C:
+                dc.l    $0D200D21, $0D220D23, $0D200D20, $0D200D20
+                dc.l    $0D2C0D2D, $0D2E0D2F, $0D300D31, $0D2C0D32
+HorizTile_03705C:
+                dc.l    $0D240D25, $0D260D27
                 dc.l    $0D210D28, $0D290D2A, $0D330D34, $0D350D36, $0D2D0D37, $0D380D39
+HorizTile_03707C:
                 dc.l    $0D220D2B, $0D200D20, $0D200D20, $0D200D28, $0D2E0D3A, $0D3B0D31
-                dc.l    $0D300D2C, $0D320D37, $0D290D2B, $0D200D28, $0D290D2A, $0D220D25
-                dc.l    $0D380D3A, $0D3B0D37, $0D380D39, $0D2E0D34, $0D260D27, $0D210D3C
+                dc.l    $0D300D2C, $0D320D37
+HorizTile_03709C:
+                dc.l    $0D290D2B, $0D200D28, $0D290D2A, $0D220D25
+                dc.l    $0D380D3A, $0D3B0D37, $0D380D39, $0D2E0D34
+HorizTile_0370BC:
+                dc.l    $0D260D27, $0D210D3C
                 dc.l    $0D3D0D3E, $0D3F0D40, $0D350D36, $0D2D0D41, $0D420D43, $0D440D45
+HorizTile_0370DC:
                 dc.l    $0D220D2B, $0D200D20, $0D200D20, $0D200D28, $0D2E0D3A, $0D3B0D31
-                dc.l    $0D300D2C, $0D320D37, $0D290D2B, $0D200D28, $0D290D2A, $0D220D25
-                dc.l    $0D380D3A, $0D3B0D37, $0D380D39, $0D2E0D34, $0D260D27, $0D210D3C
+                dc.l    $0D300D2C, $0D320D37
+HorizTile_0370FC:
+                dc.l    $0D290D2B, $0D200D28, $0D290D2A, $0D220D25
+                dc.l    $0D380D3A, $0D3B0D37, $0D380D39, $0D2E0D34
+HorizTile_03711C:
+                dc.l    $0D260D27, $0D210D3C
                 dc.l    $0D3D0D3E, $0D3F0D40, $0D350D36, $0D2D0D41, $0D420D43, $0D440D45
+HorizTile_03713C:
                 dc.l    $0D200D21, $0D220D23, $0D200D20, $0D200D20, $0D2C0D2D, $0D2E0D2F
-                dc.l    $0D300D31, $0D2C0D32, $0D240D25, $0D260D27, $0D210D28, $0D290D2A
-                dc.l    $0D330D34, $0D350D36, $0D2D0D37, $0D380D39, $0D220D2B, $0D200D20
+                dc.l    $0D300D31, $0D2C0D32
+HorizTile_03715C:
+                dc.l    $0D240D25, $0D260D27, $0D210D28, $0D290D2A
+                dc.l    $0D330D34, $0D350D36, $0D2D0D37, $0D380D39
+HorizTile_03717C:
+                dc.l    $0D220D2B, $0D200D20
                 dc.l    $0D200D20, $0D200D28, $0D2E0D3A, $0D3B0D31, $0D300D2C, $0D320D37
+HorizTile_03719C:
                 dc.l    $0D290D2B, $0D200D28, $0D290D2A, $0D220D25, $0D380D3A, $0D3B0D37
-                dc.l    $0D380D39, $0D2E0D34, $0D260D27, $0D210D3C, $0D3D0D3E, $0D3F0D40
-                dc.l    $0D350D36, $0D2D0D41, $0D420D43, $0D440D45, $0D220D2B, $0D200D20
+                dc.l    $0D380D39, $0D2E0D34
+HorizTile_0371BC:
+                dc.l    $0D260D27, $0D210D3C, $0D3D0D3E, $0D3F0D40
+                dc.l    $0D350D36, $0D2D0D41, $0D420D43, $0D440D45
+HorizTile_0371DC:
+                dc.l    $0D220D2B, $0D200D20
                 dc.l    $0D200D20, $0D200D28, $0D2E0D3A, $0D3B0D31, $0D300D2C, $0D320D37
+HorizTile_0371FC:
                 dc.l    $0D290D2B, $0D200D28, $0D290D2A, $0D220D25, $0D380D3A, $0D3B0D37
-                dc.l    $0D380D39, $0D2E0D34, $0D260D27, $0D210D3C, $0D3D0D3E, $0D3F0D40
+                dc.l    $0D380D39, $0D2E0D34
+HorizTile_03721C:
+                dc.l    $0D260D27, $0D210D3C, $0D3D0D3E, $0D3F0D40
                 dc.l    $0D350D36, $0D2D0D41, $0D420D43, $0D440D45
 
 HorizonDesc_LayerA_8:                                      ; XREF: $015AFA
@@ -28506,50 +29030,91 @@ HorizTile_037736:
                 dc.l    $0D8F0D8F, $0D600D96, $0D970D97, $0D980D99, $0D940D94
                 dc.w    $0D60
 HorizTile_037756:
-                dc.w    $0003
-                dc.l    $7A180003, $78380003, $79F80003, $78180003, $79D80003, $7AF80003
-                dc.l    $79B80003, $7AD80003, $79980003, $7AB80003, $79780003, $7A980003
-                dc.l    $79580003, $7A780003, $79380003, $7A580003, $79180003, $7A380003
-                dc.l    $78F80003, $7A180003, $78D80003, $79F80003, $78B80003, $79D80003
-                dc.l    $78980003, $79B80003, $78780003, $79980003, $78580003, $79780003
-                dc.l    $78380003, $79580003, $78180003, $79380003, $7AF80003, $79180003
-                dc.l    $7AD80003, $78F80003, $7AB80003, $78D80003, $7A980003, $78B80003
-                dc.l    $7A780003, $78980003, $7A580003, $78780003, $7A380003
-                dc.w    $7858
+                dc.l    HorizTile_037A18, HorizTile_037838, HorizTile_0379F8, HorizTile_037818
+                dc.l    HorizTile_0379D8, HorizTile_037AF8, HorizTile_0379B8, HorizTile_037AD8
+                dc.l    HorizTile_037998, HorizTile_037AB8, HorizTile_037978, HorizTile_037A98
+                dc.l    HorizTile_037958, HorizTile_037A78, HorizTile_037938, HorizTile_037A58
+                dc.l    HorizTile_037918, HorizTile_037A38, HorizTile_0378F8, HorizTile_037A18
+                dc.l    HorizTile_0378D8, HorizTile_0379F8, HorizTile_0378B8, HorizTile_0379D8
+                dc.l    HorizTile_037898, HorizTile_0379B8, HorizTile_037878, HorizTile_037998
+                dc.l    HorizTile_037858, HorizTile_037978, HorizTile_037838, HorizTile_037958
+                dc.l    HorizTile_037818, HorizTile_037938, HorizTile_037AF8, HorizTile_037918
+                dc.l    HorizTile_037AD8, HorizTile_0378F8, HorizTile_037AB8, HorizTile_0378D8
+                dc.l    HorizTile_037A98, HorizTile_0378B8, HorizTile_037A78, HorizTile_037898
+                dc.l    HorizTile_037A58, HorizTile_037878, HorizTile_037A38, HorizTile_037858
 HorizTile_037816:
                 dc.w    $0302
 HorizTile_037818:
                 dc.l    $0DE00DE0, $0DE10DE2, $0DE30DE4, $0DE50DA1, $0DE80DE9, $0DEA0DEB
-                dc.l    $0DEC0DED, $0DEE0DA7, $0DA20DA0, $0DA00DA0, $0DA30DA4, $0DA50DA6
-                dc.l    $0DA80DA9, $0DAA0DAB, $0DAC0DAD, $0DAE0DAF, $0DE60DE7, $0DE00DE0
+                dc.l    $0DEC0DED, $0DEE0DA7
+HorizTile_037838:
+                dc.l    $0DA20DA0, $0DA00DA0, $0DA30DA4, $0DA50DA6
+                dc.l    $0DA80DA9, $0DAA0DAB, $0DAC0DAD, $0DAE0DAF
+HorizTile_037858:
+                dc.l    $0DE60DE7, $0DE00DE0
                 dc.l    $0DA00DA0, $0DA00DB0, $0DEF0DF0, $0DF10DF2, $0DB80DB9, $0DBA0DBB
+HorizTile_037878:
                 dc.l    $0DB10DB2, $0DB30DB4, $0DB50DB6, $0DA00DA0, $0DBC0DBD, $0DBE0DBF
-                dc.l    $0DC00DC1, $0DC20DC2, $0DB70DF3, $0DF40DF5, $0DF60DF7, $0DF80DE0
-                dc.l    $0DC30DF9, $0DFA0DFB, $0DFC0DFD, $0DFE0DFF, $0DE00DE0, $0DE10DE2
+                dc.l    $0DC00DC1, $0DC20DC2
+HorizTile_037898:
+                dc.l    $0DB70DF3, $0DF40DF5, $0DF60DF7, $0DF80DE0
+                dc.l    $0DC30DF9, $0DFA0DFB, $0DFC0DFD, $0DFE0DFF
+HorizTile_0378B8:
+                dc.l    $0DE00DE0, $0DE10DE2
                 dc.l    $0DE30DE4, $0DE50DA1, $0DE80DE9, $0DEA0DEB, $0DEC0DED, $0DEE0DA7
+HorizTile_0378D8:
                 dc.l    $0DA20DA0, $0DA00DA0, $0DA30DA4, $0DA50DA6, $0DA80DA9, $0DAA0DAB
-                dc.l    $0DAC0DAD, $0DAE0DAF, $0DB70DF3, $0DF40DF5, $0DF60DF7, $0DF80DE0
-                dc.l    $0DC30DF9, $0DFA0DFB, $0DFC0DFD, $0DFE0DFF, $0DE00DE0, $0DE10DE2
+                dc.l    $0DAC0DAD, $0DAE0DAF
+HorizTile_0378F8:
+                dc.l    $0DB70DF3, $0DF40DF5, $0DF60DF7, $0DF80DE0
+                dc.l    $0DC30DF9, $0DFA0DFB, $0DFC0DFD, $0DFE0DFF
+HorizTile_037918:
+                dc.l    $0DE00DE0, $0DE10DE2
                 dc.l    $0DE30DE4, $0DE50DA1, $0DE80DE9, $0DEA0DEB, $0DEC0DED, $0DEE0DA7
+HorizTile_037938:
                 dc.l    $0DA20DA0, $0DA00DA0, $0DA30DA4, $0DA50DA6, $0DA80DA9, $0DAA0DAB
-                dc.l    $0DAC0DAD, $0DAE0DAF, $0DE60DE7, $0DE00DE0, $0DA00DA0, $0DA00DB0
-                dc.l    $0DEF0DF0, $0DF10DF2, $0DB80DB9, $0DBA0DBB, $0DB10DB2, $0DB30DB4
+                dc.l    $0DAC0DAD, $0DAE0DAF
+HorizTile_037958:
+                dc.l    $0DE60DE7, $0DE00DE0, $0DA00DA0, $0DA00DB0
+                dc.l    $0DEF0DF0, $0DF10DF2, $0DB80DB9, $0DBA0DBB
+HorizTile_037978:
+                dc.l    $0DB10DB2, $0DB30DB4
                 dc.l    $0DB50DB6, $0DA00DA0, $0DBC0DBD, $0DBE0DBF, $0DC00DC1, $0DC20DC2
+HorizTile_037998:
                 dc.l    $0DB70DF3, $0DF40DF5, $0DF60DF7, $0DF80DE0, $0DC30DF9, $0DFA0DFB
-                dc.l    $0DFC0DFD, $0DFE0DFF, $0DE00DE0, $0DE10DE2, $0DE30DE4, $0DE50DA1
-                dc.l    $0DE80DE9, $0DEA0DEB, $0DEC0DED, $0DEE0DA7, $0DA20DA0, $0DA00DA0
+                dc.l    $0DFC0DFD, $0DFE0DFF
+HorizTile_0379B8:
+                dc.l    $0DE00DE0, $0DE10DE2, $0DE30DE4, $0DE50DA1
+                dc.l    $0DE80DE9, $0DEA0DEB, $0DEC0DED, $0DEE0DA7
+HorizTile_0379D8:
+                dc.l    $0DA20DA0, $0DA00DA0
                 dc.l    $0DA30DA4, $0DA50DA6, $0DA80DA9, $0DAA0DAB, $0DAC0DAD, $0DAE0DAF
+HorizTile_0379F8:
                 dc.l    $0DB70DF3, $0DF40DF5, $0DF60DF7, $0DF80DE0, $0DC30DF9, $0DFA0DFB
-                dc.l    $0DFC0DFD, $0DFE0DFF, $0DE00DE0, $0DE10DE2, $0DE30DE4, $0DE50DA1
-                dc.l    $0DE80DE9, $0DEA0DEB, $0DEC0DED, $0DEE0DA7, $0DA20DA0, $0DA00DA0
+                dc.l    $0DFC0DFD, $0DFE0DFF
+HorizTile_037A18:
+                dc.l    $0DE00DE0, $0DE10DE2, $0DE30DE4, $0DE50DA1
+                dc.l    $0DE80DE9, $0DEA0DEB, $0DEC0DED, $0DEE0DA7
+HorizTile_037A38:
+                dc.l    $0DA20DA0, $0DA00DA0
                 dc.l    $0DA30DA4, $0DA50DA6, $0DA80DA9, $0DAA0DAB, $0DAC0DAD, $0DAE0DAF
+HorizTile_037A58:
                 dc.l    $0DE60DE7, $0DE00DE0, $0DA00DA0, $0DA00DB0, $0DEF0DF0, $0DF10DF2
-                dc.l    $0DB80DB9, $0DBA0DBB, $0DB10DB2, $0DB30DB4, $0DB50DB6, $0DA00DA0
-                dc.l    $0DBC0DBD, $0DBE0DBF, $0DC00DC1, $0DC20DC2, $0DB70DF3, $0DF40DF5
+                dc.l    $0DB80DB9, $0DBA0DBB
+HorizTile_037A78:
+                dc.l    $0DB10DB2, $0DB30DB4, $0DB50DB6, $0DA00DA0
+                dc.l    $0DBC0DBD, $0DBE0DBF, $0DC00DC1, $0DC20DC2
+HorizTile_037A98:
+                dc.l    $0DB70DF3, $0DF40DF5
                 dc.l    $0DF60DF7, $0DF80DE0, $0DC30DF9, $0DFA0DFB, $0DFC0DFD, $0DFE0DFF
+HorizTile_037AB8:
                 dc.l    $0DE00DE0, $0DE10DE2, $0DE30DE4, $0DE50DA1, $0DE80DE9, $0DEA0DEB
-                dc.l    $0DEC0DED, $0DEE0DA7, $0DA20DA0, $0DA00DA0, $0DA30DA4, $0DA50DA6
-                dc.l    $0DA80DA9, $0DAA0DAB, $0DAC0DAD, $0DAE0DAF, $0DB70DF3, $0DF40DF5
+                dc.l    $0DEC0DED, $0DEE0DA7
+HorizTile_037AD8:
+                dc.l    $0DA20DA0, $0DA00DA0, $0DA30DA4, $0DA50DA6
+                dc.l    $0DA80DA9, $0DAA0DAB, $0DAC0DAD, $0DAE0DAF
+HorizTile_037AF8:
+                dc.l    $0DB70DF3, $0DF40DF5
                 dc.l    $0DF60DF7, $0DF80DE0, $0DC30DF9, $0DFA0DFB, $0DFC0DFD, $0DFE0DFF
                 dc.l    HorizTile_037C32, HorizTile_037B30, HorizTile_037C30
 
@@ -28731,50 +29296,91 @@ HorizTile_038012:
                 dc.l    $0E240E25, $0E260E15, $0E160E27, $0E280E29, $0E2A0E2B
                 dc.w    $0E2C
 HorizTile_038032:
-                dc.w    $0003
-                dc.l    $82F40003, $81140003, $82D40003, $80F40003, $82B40003, $83D40003
-                dc.l    $82940003, $83B40003, $82740003, $83940003, $82540003, $83740003
-                dc.l    $82340003, $83540003, $82140003, $83340003, $81F40003, $83140003
-                dc.l    $81D40003, $82F40003, $81B40003, $82D40003, $81940003, $82B40003
-                dc.l    $81740003, $82940003, $81540003, $82740003, $81340003, $82540003
-                dc.l    $81140003, $82340003, $80F40003, $82140003, $83D40003, $81F40003
-                dc.l    $83B40003, $81D40003, $83940003, $81B40003, $83740003, $81940003
-                dc.l    $83540003, $81740003, $83340003, $81540003, $83140003
-                dc.w    $8134
+                dc.l    HorizTile_0382F4, HorizTile_038114, HorizTile_0382D4, HorizTile_0380F4
+                dc.l    HorizTile_0382B4, HorizTile_0383D4, HorizTile_038294, HorizTile_0383B4
+                dc.l    HorizTile_038274, HorizTile_038394, HorizTile_038254, HorizTile_038374
+                dc.l    HorizTile_038234, HorizTile_038354, HorizTile_038214, HorizTile_038334
+                dc.l    HorizTile_0381F4, HorizTile_038314, HorizTile_0381D4, HorizTile_0382F4
+                dc.l    HorizTile_0381B4, HorizTile_0382D4, HorizTile_038194, HorizTile_0382B4
+                dc.l    HorizTile_038174, HorizTile_038294, HorizTile_038154, HorizTile_038274
+                dc.l    HorizTile_038134, HorizTile_038254, HorizTile_038114, HorizTile_038234
+                dc.l    HorizTile_0380F4, HorizTile_038214, HorizTile_0383D4, HorizTile_0381F4
+                dc.l    HorizTile_0383B4, HorizTile_0381D4, HorizTile_038394, HorizTile_0381B4
+                dc.l    HorizTile_038374, HorizTile_038194, HorizTile_038354, HorizTile_038174
+                dc.l    HorizTile_038334, HorizTile_038154, HorizTile_038314, HorizTile_038134
 HorizTile_0380F2:
                 dc.w    $0302
 HorizTile_0380F4:
                 dc.l    $0E400E40, $0E400E40, $0E400E40, $0E400E41, $0E4B0E4C, $0E4D0E4E
-                dc.l    $0E4F0E50, $0E510E52, $0E420E43, $0E440E45, $0E460E47, $0E480E40
-                dc.l    $0E530E54, $0E550E56, $0E570E58, $0E590E5A, $0E400E49, $0E4A0E48
+                dc.l    $0E4F0E50, $0E510E52
+HorizTile_038114:
+                dc.l    $0E420E43, $0E440E45, $0E460E47, $0E480E40
+                dc.l    $0E530E54, $0E550E56, $0E570E58, $0E590E5A
+HorizTile_038134:
+                dc.l    $0E400E49, $0E4A0E48
                 dc.l    $0E400E40, $0E400E40, $0E5B0E5C, $0E5D0E5E, $0E6D0E6E, $0E6F0E70
+HorizTile_038154:
                 dc.l    $0E5F0E60, $0E610E62, $0E630E64, $0E650E40, $0E710E72, $0E730E74
-                dc.l    $0E750E76, $0E770E78, $0E660E67, $0E680E69, $0E6A0E6B, $0E6C0E40
-                dc.l    $0E790E7A, $0E7B0E7C, $0E7D0E7E, $0E7F0E80, $0E400E40, $0E400E40
+                dc.l    $0E750E76, $0E770E78
+HorizTile_038174:
+                dc.l    $0E660E67, $0E680E69, $0E6A0E6B, $0E6C0E40
+                dc.l    $0E790E7A, $0E7B0E7C, $0E7D0E7E, $0E7F0E80
+HorizTile_038194:
+                dc.l    $0E400E40, $0E400E40
                 dc.l    $0E400E40, $0E400E41, $0E4B0E4C, $0E4D0E4E, $0E4F0E50, $0E510E52
+HorizTile_0381B4:
                 dc.l    $0E420E43, $0E440E45, $0E460E47, $0E480E40, $0E530E54, $0E550E56
-                dc.l    $0E570E58, $0E590E5A, $0E5F0E60, $0E610E62, $0E630E64, $0E650E40
-                dc.l    $0E710E72, $0E730E74, $0E750E76, $0E770E78, $0E400E40, $0E400E40
+                dc.l    $0E570E58, $0E590E5A
+HorizTile_0381D4:
+                dc.l    $0E5F0E60, $0E610E62, $0E630E64, $0E650E40
+                dc.l    $0E710E72, $0E730E74, $0E750E76, $0E770E78
+HorizTile_0381F4:
+                dc.l    $0E400E40, $0E400E40
                 dc.l    $0E400E40, $0E400E41, $0E4B0E4C, $0E4D0E4E, $0E4F0E50, $0E510E52
+HorizTile_038214:
                 dc.l    $0E420E43, $0E440E45, $0E460E47, $0E480E40, $0E530E54, $0E550E56
-                dc.l    $0E570E58, $0E590E5A, $0E400E49, $0E4A0E48, $0E400E40, $0E400E40
-                dc.l    $0E5B0E5C, $0E5D0E5E, $0E6D0E6E, $0E6F0E70, $0E5F0E60, $0E610E62
+                dc.l    $0E570E58, $0E590E5A
+HorizTile_038234:
+                dc.l    $0E400E49, $0E4A0E48, $0E400E40, $0E400E40
+                dc.l    $0E5B0E5C, $0E5D0E5E, $0E6D0E6E, $0E6F0E70
+HorizTile_038254:
+                dc.l    $0E5F0E60, $0E610E62
                 dc.l    $0E630E64, $0E650E40, $0E710E72, $0E730E74, $0E750E76, $0E770E78
+HorizTile_038274:
                 dc.l    $0E660E67, $0E680E69, $0E6A0E6B, $0E6C0E40, $0E790E7A, $0E7B0E7C
-                dc.l    $0E7D0E7E, $0E7F0E80, $0E400E40, $0E400E40, $0E400E40, $0E400E41
-                dc.l    $0E4B0E4C, $0E4D0E4E, $0E4F0E50, $0E510E52, $0E420E43, $0E440E45
+                dc.l    $0E7D0E7E, $0E7F0E80
+HorizTile_038294:
+                dc.l    $0E400E40, $0E400E40, $0E400E40, $0E400E41
+                dc.l    $0E4B0E4C, $0E4D0E4E, $0E4F0E50, $0E510E52
+HorizTile_0382B4:
+                dc.l    $0E420E43, $0E440E45
                 dc.l    $0E460E47, $0E480E40, $0E530E54, $0E550E56, $0E570E58, $0E590E5A
+HorizTile_0382D4:
                 dc.l    $0E5F0E60, $0E610E62, $0E630E64, $0E650E40, $0E710E72, $0E730E74
-                dc.l    $0E750E76, $0E770E78, $0E400E40, $0E400E40, $0E400E40, $0E400E41
-                dc.l    $0E4B0E4C, $0E4D0E4E, $0E4F0E50, $0E510E52, $0E420E43, $0E440E45
+                dc.l    $0E750E76, $0E770E78
+HorizTile_0382F4:
+                dc.l    $0E400E40, $0E400E40, $0E400E40, $0E400E41
+                dc.l    $0E4B0E4C, $0E4D0E4E, $0E4F0E50, $0E510E52
+HorizTile_038314:
+                dc.l    $0E420E43, $0E440E45
                 dc.l    $0E460E47, $0E480E40, $0E530E54, $0E550E56, $0E570E58, $0E590E5A
+HorizTile_038334:
                 dc.l    $0E400E49, $0E4A0E48, $0E400E40, $0E400E40, $0E5B0E5C, $0E5D0E5E
-                dc.l    $0E6D0E6E, $0E6F0E70, $0E5F0E60, $0E610E62, $0E630E64, $0E650E40
-                dc.l    $0E710E72, $0E730E74, $0E750E76, $0E770E78, $0E660E67, $0E680E69
+                dc.l    $0E6D0E6E, $0E6F0E70
+HorizTile_038354:
+                dc.l    $0E5F0E60, $0E610E62, $0E630E64, $0E650E40
+                dc.l    $0E710E72, $0E730E74, $0E750E76, $0E770E78
+HorizTile_038374:
+                dc.l    $0E660E67, $0E680E69
                 dc.l    $0E6A0E6B, $0E6C0E40, $0E790E7A, $0E7B0E7C, $0E7D0E7E, $0E7F0E80
+HorizTile_038394:
                 dc.l    $0E400E40, $0E400E40, $0E400E40, $0E400E41, $0E4B0E4C, $0E4D0E4E
-                dc.l    $0E4F0E50, $0E510E52, $0E420E43, $0E440E45, $0E460E47, $0E480E40
-                dc.l    $0E530E54, $0E550E56, $0E570E58, $0E590E5A, $0E5F0E60, $0E610E62
+                dc.l    $0E4F0E50, $0E510E52
+HorizTile_0383B4:
+                dc.l    $0E420E43, $0E440E45, $0E460E47, $0E480E40
+                dc.l    $0E530E54, $0E550E56, $0E570E58, $0E590E5A
+HorizTile_0383D4:
+                dc.l    $0E5F0E60, $0E610E62
                 dc.l    $0E630E64, $0E650E40, $0E710E72, $0E730E74, $0E750E76, $0E770E78
                 dc.l    HorizTile_0384C2, HorizTile_038400, HorizTile_0384C0
 HorizTile_038400:
@@ -30276,8 +30882,17 @@ SprFrame_03DECC:
                 dc.l    $008168C9, $000A0003, $001B0081, $691E0006, $0002000A, $0081693C
                 dc.l    $00050001, $00040081, $6948001E, $00090105, $0081694D, $00100005
                 dc.l    $004B0081, $6A5B000A, $0003001B, $00816AAB, $00060002, $000A0081
-                dc.l    $6AC90005, $00010004, $00816AD5, $00310005, $00F00081, $00100036
-                dc.l    $000400D4, $00816ADA, $002D0004, $00B00081, $6BB20028, $000500C3
+                dc.l    $6AC90005, $00010004, $00816AD5, $00310005, $00F00081
+                dc.w    $0010
+SprFrame_03DFD0:
+                dc.w    $0036
+                dc.l    $000400D4, $00816ADA
+SprFrame_03DFDA:
+                dc.l    $002D0004, $00B00081
+                dc.w    $6BB2
+SprFrame_03DFE4:
+                dc.w    $0028
+                dc.l    $000500C3
                 dc.l    $00816C66, $00200006, $00BA0081, $6D2E0032, $000500F5, $00816DEE
                 dc.l    $001B0003, $004E0081, $6EE8000E, $0002001A, $00816F39, $00080001
                 dc.l    $00070081, $6F550005, $00010004, $00816F5D
@@ -30316,8 +30931,21 @@ SprFrame_03E188:
                 dc.w    $0041
                 dc.l    $00100400, $0082129A, $00210008, $01000082
                 dc.l    $16AA0011, $00040040, $008217B2, $00090003, $00180082, $17F60005
-                dc.l    $00020008, $00821811, $00350006, $01380082, $181B0035, $00060138
-                dc.l    $00821959, $00350006, $01380082, $1A970035, $00060138, $00821BD5
+                dc.l    $00020008, $00821811
+SprFrame_03E1BA:
+                dc.l    $00350006, $01380082
+                dc.w    $181B
+SprFrame_03E1C4:
+                dc.w    $0035
+                dc.l    $00060138
+                dc.l    $00821959
+SprFrame_03E1CE:
+                dc.l    $00350006, $01380082
+                dc.w    $1A97
+SprFrame_03E1D8:
+                dc.w    $0035
+                dc.l    $00060138, $00821BD5
+SprFrame_03E1E2:
                 dc.l    $00190007, $00A80082
                 dc.w    $1D13
 SprFrame_03E1EC:
@@ -30357,7 +30985,10 @@ SprFrame_03E318:
 SprFrame_03E34A:
                 dc.l    $0052000D, $041D0082, $5705002A, $0007011F, $00825B2F, $00150004
                 dc.l    $00500082, $5C55000B, $00020014, $00825CA9, $00060001, $00050082
-                dc.l    $5CBF0088, $000B05CD, $00825CC5, $00450006, $01980082, $629D0023
+                dc.w    $5CBF
+SprFrame_03E37C:
+                dc.w    $0088
+                dc.l    $000B05CD, $00825CC5, $00450006, $01980082, $629D0023
                 dc.l    $00030066, $0082643B, $00110002, $00200082, $64A40009, $00010008
                 dc.l    $008264C6
 SprFrame_03E3AE:
@@ -30888,10 +31519,32 @@ SprFrame_03F678:
 SprFrame_03F6AA:
                 dc.l    $003D0008, $01E00087, $2C820020, $0004007C
                 dc.l    $00872E6A, $00110002, $00200087, $2EEA0009, $00020010, $00872F0C
-                dc.l    $00060001, $00050087, $2F1E0039, $00050118, $00872F24, $00360004
-                dc.l    $00D40087, $30410038, $0006014A, $00873119, $001E0006, $00AE0087
-                dc.l    $3269001E, $000800E8, $0087331D, $001C0006, $00A20087, $340D002B
-                dc.l    $000600FC, $008734B5, $00330005, $00FA0087
+                dc.l    $00060001, $00050087
+                dc.w    $2F1E
+SprFrame_03F6DC:
+                dc.w    $0039
+                dc.l    $00050118, $00872F24
+SprFrame_03F6E6:
+                dc.l    $00360004
+                dc.l    $00D40087
+                dc.w    $3041
+SprFrame_03F6F0:
+                dc.w    $0038
+                dc.l    $0006014A, $00873119
+SprFrame_03F6FA:
+                dc.l    $001E0006, $00AE0087
+                dc.w    $3269
+SprFrame_03F704:
+                dc.w    $001E
+                dc.l    $000800E8, $0087331D
+SprFrame_03F70E:
+                dc.l    $001C0006, $00A20087
+                dc.w    $340D
+SprFrame_03F718:
+                dc.w    $002B
+                dc.l    $000600FC, $008734B5
+SprFrame_03F722:
+                dc.l    $00330005, $00FA0087
                 dc.w    $35B7
 SprFrame_03F72C:
                 dc.w    $0020
@@ -30975,11 +31628,19 @@ SprFrame_03FA7E:
                 dc.w    $003D
                 dc.l    $0005012C, $00877857, $001F0003
                 dc.l    $005A0087, $79880010, $0002001E, $008779E5, $00080001, $00070087
-                dc.l    $7A050004, $00010003, $00877A0D, $003D0004, $00F00087, $7A11001F
+                dc.l    $7A050004, $00010003, $00877A0D
+SprFrame_03FAB0:
+                dc.l    $003D0004, $00F00087, $7A11001F
                 dc.l    $0003005A, $00877B05, $00100002, $001E0087, $7B620008, $00010007
-                dc.l    $00877B82, $00040001, $00030087, $7B8A003C, $000400EC, $00877B8E
+                dc.l    $00877B82, $00040001, $00030087
+                dc.w    $7B8A
+SprFrame_03FAE2:
+                dc.w    $003C
+                dc.l    $000400EC, $00877B8E
                 dc.l    $001E0002, $003A0087, $7C7E000F, $0002001C, $00877CBA, $00080001
-                dc.l    $00070087, $7CD80004, $00010003, $00877CE0, $003E0004, $00F40087
+                dc.l    $00070087, $7CD80004, $00010003, $00877CE0
+SprFrame_03FB14:
+                dc.l    $003E0004, $00F40087
                 dc.l    $7CE4001F, $0002003C, $00877DDC, $00100002, $001E0087, $7E1A0008
                 dc.l    $00010007, $00877E3A, $00040001, $00030087
                 dc.w    $7E42
