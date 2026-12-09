@@ -2806,18 +2806,9 @@ Motor_WarmUpAndCheck_Skip2:                                      ; XREF: $0026EE
 ; -----------------------------------------------------------------------------
 
 JmpTbl_MotorWarmUpStates_Base:                                      ; XREF: $002768
-                dc.w    $0000                           ; Alignment padding
-
-; -----------------------------------------------------------------------------
-; DATA / TABLE: JmpTbl_MotorWarmUpStates ($002770)
-; Motor warm-up state machine jump table (5 states)
-; -----------------------------------------------------------------------------
-JmpTbl_MotorWarmUpStates:
-                dc.l    $27820000
-                dc.l    $27B40000
-                dc.l    $27D60000
-                dc.l    $28080000
-                dc.w    $2828
+                dc.l    Motor_WarmUpState_0, Motor_WarmUpState_1, Motor_WarmUpState_2, Motor_WarmUpState_3
+                dc.l    Motor_WarmUpState_4
+Motor_WarmUpState_0:
                 move.b  #$C,d0
                 bsr.w   Motor_SetHorizontalPWM          ; Writes horizontal motor PWM/direction nibble (bits 0..3) to Motor Por...
                 btst    #5,d1
@@ -2832,6 +2823,7 @@ Motor_WarmUpAndCheck_Loop4:                                      ; XREF: $0027A8
                 move.w  #4,d6
                 bra.w   Motor_WarmUpAndCheck_Loop2
 ; -----------------------------------------------------------------------------
+Motor_WarmUpState_1:
                 move.b  #4,d0
                 bsr.w   Motor_SetHorizontalPWM          ; Writes horizontal motor PWM/direction nibble (bits 0..3) to Motor Por...
                 btst    #4,d1
@@ -2840,6 +2832,7 @@ Motor_WarmUpAndCheck_Loop4:                                      ; XREF: $0027A8
                 move.w  #8,d6
                 bra.w   Motor_WarmUpAndCheck_Loop2
 ; -----------------------------------------------------------------------------
+Motor_WarmUpState_2:
                 move.b  #4,d0
                 bsr.w   Motor_SetHorizontalPWM          ; Writes horizontal motor PWM/direction nibble (bits 0..3) to Motor Por...
                 btst    #3,d1
@@ -2854,6 +2847,7 @@ Motor_WarmUpAndCheck_Loop5:                                      ; XREF: $0027FC
                 move.w  #$C,d6
                 bra.w   Motor_WarmUpAndCheck_Loop2
 ; -----------------------------------------------------------------------------
+Motor_WarmUpState_3:
                 move.b  #$C,d0
                 bsr.w   Motor_SetHorizontalPWM          ; Writes horizontal motor PWM/direction nibble (bits 0..3) to Motor Por...
                 btst    #4,d1
@@ -2863,6 +2857,7 @@ Motor_WarmUpAndCheck_Loop5:                                      ; XREF: $0027FC
                 move.w  #$10,d6
                 bra.w   Motor_WarmUpAndCheck_Loop2
 ; -----------------------------------------------------------------------------
+Motor_WarmUpState_4:
                 move.b  #0,d0
                 bsr.w   Motor_SetHorizontalPWM          ; Writes horizontal motor PWM/direction nibble (bits 0..3) to Motor Por...
                 cmpi.w  #$10,d5
@@ -2878,18 +2873,9 @@ Motor_WarmUpAndCheck_Skip3:                                      ; XREF: $002760
 ; -----------------------------------------------------------------------------
 
 JmpTbl_MotorCalibStates_Base:                                      ; XREF: $002840
-                dc.w    $0000                           ; Alignment padding
-
-; -----------------------------------------------------------------------------
-; DATA / TABLE: JmpTbl_MotorCalibStates ($002848)
-; Motor calibration state machine jump table (5 states)
-; -----------------------------------------------------------------------------
-JmpTbl_MotorCalibStates:
-                dc.l    $285A0000
-                dc.l    $288C0000
-                dc.l    $28AE0000
-                dc.l    $28E00000
-                dc.w    $2900
+                dc.l    Motor_CalibState_0, Motor_CalibState_1, Motor_CalibState_2, Motor_CalibState_3
+                dc.l    Motor_CalibState_4
+Motor_CalibState_0:
                 move.b  #$40,d0
                 bsr.w   Motor_SetVerticalPWM            ; Writes vertical motor PWM/direction nibble (bits 4..7) to Motor Port ...
                 btst    #0,d1
@@ -2904,6 +2890,7 @@ Motor_WarmUpAndCheck_Loop6:                                      ; XREF: $002880
                 move.w  #4,d5
                 bra.w   Motor_WarmUpAndCheck_Loop2
 ; -----------------------------------------------------------------------------
+Motor_CalibState_1:
                 move.b  #$C0,d0
                 bsr.w   Motor_SetVerticalPWM            ; Writes vertical motor PWM/direction nibble (bits 4..7) to Motor Port ...
                 btst    #1,d1
@@ -2912,6 +2899,7 @@ Motor_WarmUpAndCheck_Loop6:                                      ; XREF: $002880
                 move.w  #8,d5
                 bra.w   Motor_WarmUpAndCheck_Loop2
 ; -----------------------------------------------------------------------------
+Motor_CalibState_2:
                 move.b  #$C0,d0
                 bsr.w   Motor_SetVerticalPWM            ; Writes vertical motor PWM/direction nibble (bits 4..7) to Motor Port ...
                 btst    #2,d1
@@ -2926,6 +2914,7 @@ Motor_WarmUpAndCheck_Loop7:                                      ; XREF: $0028D4
                 move.w  #$C,d5
                 bra.w   Motor_WarmUpAndCheck_Loop2
 ; -----------------------------------------------------------------------------
+Motor_CalibState_3:
                 move.b  #$40,d0
                 bsr.w   Motor_SetVerticalPWM            ; Writes vertical motor PWM/direction nibble (bits 4..7) to Motor Port ...
                 btst    #1,d1
@@ -2935,6 +2924,7 @@ Motor_WarmUpAndCheck_Loop7:                                      ; XREF: $0028D4
                 move.w  #$10,d5
                 bra.w   Motor_WarmUpAndCheck_Loop2
 ; -----------------------------------------------------------------------------
+Motor_CalibState_4:
                 move.b  #0,d0
                 bsr.w   Motor_SetVerticalPWM            ; Writes vertical motor PWM/direction nibble (bits 4..7) to Motor Port ...
                 cmpi.w  #$10,d6
@@ -16785,91 +16775,91 @@ RomData_010000:
                 dc.l    $00000102
                 dc.w    $00FE
 WaveSubForm_010720:
-                dc.l    $0003F290, $09506012, $0003F2C2, $09506012, $0003F2F4, $09506012
-                dc.l    $0003F326, $09506012
+                dc.l    SprFrame_03F290, $09506012, SprFrame_03F2C2, $09506012, SprFrame_03F2F4, $09506012
+                dc.l    SprFrame_03F326, $09506012
 WaveSubForm_010740:
-                dc.l    $0003E124, $8F60400A
+                dc.l    SprFrame_03E124, $8F60400A
                 dc.l    SprFrame_03E124, $9060400A, SprFrame_03E124, $9160400A, SprFrame_03E124, $9260400A
-                dc.l    $0003E124, $9160400A, $0003E124, $9060400A
+                dc.l    SprFrame_03E124, $9160400A, SprFrame_03E124, $9060400A
 WaveSubForm_010770:
-                dc.l    $0003F5E2, $1738B806
+                dc.l    SprDesc_GroundExplosion, $1738B806
 WaveSubForm_010778:
-                dc.l    $0003F0C4, $1C38D80F, $0003E124, $0B60400A
+                dc.l    SprFrame_03F0C4, $1C38D80F, SprFrame_03E124, $0B60400A
 WaveSubForm_010788:
-                dc.l    $0003F060, $1230C00F
+                dc.l    SprFrame_03F060, $1230C00F
 WaveSubForm_010790:
-                dc.l    $0003FA1A, $7618E012
+                dc.l    SprFrame_03FA1A, $7618E012
 WaveSubForm_010798:
-                dc.l    $0003E124, $0C60400A
+                dc.l    SprFrame_03E124, $0C60400A
 WaveSubForm_0107A0:
-                dc.l    $0003F0C4, $1C38D80F
+                dc.l    SprFrame_03F0C4, $1C38D80F
 WaveSubForm_0107A8:
-                dc.l    $0003E44E, $2628C00F
+                dc.l    SprFrame_03E44E, $2628C00F
 WaveSubForm_0107B0:
-                dc.l    $0003E2B4, $0C48680A
+                dc.l    SprFrame_03E2B4, $0C48680A
 WaveSubForm_0107B8:
-                dc.l    $0003EE08, $2720C005, $0003F0F6, $1858588B
+                dc.l    SprFrame_03EE08, $2720C005, SprFrame_03F0F6, $1858588B
 WaveSubForm_0107C8:
-                dc.l    $0003E21E, $21783802
+                dc.l    SprFrame_03E21E, $21783802
 WaveSubForm_0107D0:
-                dc.l    $0003F5B0, $02605808
+                dc.l    SprFrame_03F5B0, $02605808
 WaveSubForm_0107D8:
-                dc.l    $0003F0C4, $1C38D80F
+                dc.l    SprFrame_03F0C4, $1C38D80F
 WaveSubForm_0107E0:
-                dc.l    $0003E0F2, $0F30C80F
+                dc.l    SprFrame_03E0F2, $0F30C80F
 WaveSubForm_0107E8:
-                dc.l    $0003F128, $0F38C80F
+                dc.l    SprFrame_03F128, $0F38C80F
 WaveSubForm_0107F0:
-                dc.l    $0003F5B0, $4D605808
+                dc.l    SprFrame_03F5B0, $4D605808
 WaveSubForm_0107F8:
-                dc.l    $0003F5B0, $4E605808
+                dc.l    SprFrame_03F5B0, $4E605808
 WaveSubForm_010800:
-                dc.l    $0003F5B0, $4F605808
+                dc.l    SprFrame_03F5B0, $4F605808
 WaveSubForm_010808:
-                dc.l    $0003F5B0, $50605808
+                dc.l    SprFrame_03F5B0, $50605808
 WaveSubForm_010810:
-                dc.l    $0003F0F6, $8348508B, $0003F0F6, $8448508B
+                dc.l    SprFrame_03F0F6, $8348508B, SprFrame_03F0F6, $8448508B
                 dc.l    SprFrame_03F0F6, $8548508B, SprFrame_03F0F6, $8648508B, SprFrame_03F0F6, $8748508B
                 dc.l    SprFrame_03F0F6, $8848508B, SprFrame_03F0F6, $8748508B, SprFrame_03F0F6, $8648508B
-                dc.l    $0003F0F6, $8548508B, $0003F0F6, $8448508B
+                dc.l    SprFrame_03F0F6, $8548508B, SprFrame_03F0F6, $8448508B
 WaveSubForm_010860:
-                dc.l    $0003EE08, $9B20C005
+                dc.l    SprFrame_03EE08, $9B20C005
 WaveSubForm_010868:
-                dc.l    $0003F290, $5D506012, $0003F290, $5E506012, $0003F290, $5E506012
+                dc.l    SprFrame_03F290, $5D506012, SprFrame_03F290, $5E506012, SprFrame_03F290, $5E506012
                 dc.l    SprFrame_03F2C2, $5D506012, SprFrame_03F2C2, $5D506012, SprFrame_03F2C2, $5D506012
                 dc.l    SprFrame_03F2F4, $5D506012, SprFrame_03F2F4, $5E506012, SprFrame_03F2F4, $5E506012
                 dc.l    SprFrame_03F326, $5D506012, SprFrame_03F326, $5D506012, SprFrame_03F326, $5D506012
 WaveSubForm_0108C8:
-                dc.l    $0003F290, $F6506012, $0003F2C2, $F6506012, $0003F2F4, $F6506012
-                dc.l    $0003F326, $F6506012
+                dc.l    SprFrame_03F290, $F6506012, SprFrame_03F2C2, $F6506012, SprFrame_03F2F4, $F6506012
+                dc.l    SprFrame_03F326, $F6506012
 WaveSubForm_0108E8:
-                dc.l    $0003F290, $F7506012, $0003F2C2, $F7506012, $0003F2F4, $F7506012
-                dc.l    $0003F326, $F7506012
+                dc.l    SprFrame_03F290, $F7506012, SprFrame_03F2C2, $F7506012, SprFrame_03F2F4, $F7506012
+                dc.l    SprFrame_03F326, $F7506012
 WaveSubForm_010908:
-                dc.l    $0003F290, $F8506012
+                dc.l    SprFrame_03F290, $F8506012
                 dc.l    SprFrame_03F2C2, $F8506012, SprFrame_03F2F4, $F8506012, SprFrame_03F326, $F8506012
 WaveSubForm_010928:
-                dc.l    $0003EE08, $2750D805
+                dc.l    SprFrame_03EE08, $2750D805
 WaveSubForm_010930:
-                dc.l    $0003F5B0, $02B08008
+                dc.l    SprFrame_03F5B0, $02B08008
 WaveSubForm_010938:
-                dc.l    $0003F060, $1270D00F
+                dc.l    SprFrame_03F060, $1270D00F
 WaveSubForm_010940:
-                dc.l    $0003F5E2, $1778C806
+                dc.l    SprDesc_GroundExplosion, $1778C806
 WaveSubForm_010948:
-                dc.l    $0003F128, $0F68D812
+                dc.l    SprFrame_03F128, $0F68D812
 WaveSubForm_010950:
-                dc.l    $0003E0F2, $0F70D812
+                dc.l    SprFrame_03E0F2, $0F70D812
 WaveSubForm_010958:
-                dc.l    $0003E124, $8F98600A, $0003E124, $9098600A, $0003E124, $9198600A
+                dc.l    SprFrame_03E124, $8F98600A, SprFrame_03E124, $9098600A, SprFrame_03E124, $9198600A
                 dc.l    SprFrame_03E124, $9298600A, SprFrame_03E124, $9198600A, SprFrame_03E124, $9098600A
 WaveSubForm_010988:
-                dc.l    $0003F0F6, $8388800B, $0003F0F6, $8488800B, $0003F0F6, $8588800B
+                dc.l    SprFrame_03F0F6, $8388800B, SprFrame_03F0F6, $8488800B, SprFrame_03F0F6, $8588800B
                 dc.l    SprFrame_03F0F6, $8688800B, SprFrame_03F0F6, $8788800B, SprFrame_03F0F6, $8888800B
                 dc.l    SprFrame_03F0F6, $8788800B, SprFrame_03F0F6, $8688800B, SprFrame_03F0F6, $8588800B
-                dc.l    $0003F0F6, $8488800B
+                dc.l    SprFrame_03F0F6, $8488800B
 WaveSubForm_0109D8:
-                dc.l    $0003F290, $09989012, $0003F2C2, $09989012
+                dc.l    SprFrame_03F290, $09989012, SprFrame_03F2C2, $09989012
                 dc.l    SprFrame_03F2F4, $09989012, SprFrame_03F326, $09989012
 
 ; -----------------------------------------------------------------------------
@@ -16878,122 +16868,194 @@ WaveSubForm_0109D8:
 ; XREF: $0030F4
 ; -----------------------------------------------------------------------------
 ObjTpl_06_30_ObstaclesEnemies:
-                dc.l    0, $35660000, 0, 0, 0, 1
+                dc.w    $0000
+                dc.l    Obj_GroundObstacle
+                dc.w    $0000
+                dc.l    0, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $FEE80000
                 dc.w    0
 
 ObjTpl_Game_07_GroundObstacle:                                      ; XREF: $0030F8
-                dc.l    0, $35660000, $01000000, 0, 0, 1
+                dc.w    $0000
+                dc.l    Obj_GroundObstacle
+                dc.w    $0000
+                dc.l    $01000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $FF380000
                 dc.w    0
 
 ObjTpl_Game_08_GroundObstacle:                                      ; XREF: $0030FC
-                dc.l    0, $35660000, $02000000, 0, 0, 1
+                dc.w    $0000
+                dc.l    Obj_GroundObstacle
+                dc.w    $0000
+                dc.l    $02000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $FF880000
                 dc.w    0
 
 ObjTpl_Game_09_GroundObstacle:                                      ; XREF: $003100
-                dc.l    0, $35660000, $03000000, 0, 0, 1
+                dc.w    $0000
+                dc.l    Obj_GroundObstacle
+                dc.w    $0000
+                dc.l    $03000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $FFD80000
                 dc.w    0
 
 ObjTpl_Game_10_GroundObstacle:                                      ; XREF: $003104
-                dc.l    0, $35660000, $04000000, 0, 0, 1
+                dc.w    $0000
+                dc.l    Obj_GroundObstacle
+                dc.w    $0000
+                dc.l    $04000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $00280000
                 dc.w    0
 
 ObjTpl_Game_11_GroundObstacle:                                      ; XREF: $003108
-                dc.l    0, $35660000, $05000000, 0, 0, 1
+                dc.w    $0000
+                dc.l    Obj_GroundObstacle
+                dc.w    $0000
+                dc.l    $05000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $00780000
                 dc.w    0
 
 ObjTpl_Game_12_GroundObstacle:                                      ; XREF: $00310C
-                dc.l    0, $35660000, $06000000, 0, 0, 1
+                dc.w    $0000
+                dc.l    Obj_GroundObstacle
+                dc.w    $0000
+                dc.l    $06000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $00C80000
                 dc.w    0
 
 ObjTpl_Game_13_GroundObstacle:                                      ; XREF: $003110
-                dc.l    0, $35660000, $07000000, 0, 0, 1
+                dc.w    $0000
+                dc.l    Obj_GroundObstacle
+                dc.w    $0000
+                dc.l    $07000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $01180000
                 dc.w    0
 
 ObjTpl_Game_15_EnemyFormationMember:                                      ; XREF: $003118
-                dc.l    0, $395C0000, 0, 0, 0, 3
+                dc.w    $0000
+                dc.l    Obj_EnemyFormationMember
+                dc.w    $0000
+                dc.l    0, 0, 0, 3
                 dc.l    0, 0, 0, 0, 0, $FEE80000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_16_EnemyFormationMember:                                      ; XREF: $00311C
-                dc.l    0, $395C0000, $01000000, 0, 0, 3
+                dc.w    $0000
+                dc.l    Obj_EnemyFormationMember
+                dc.w    $0000
+                dc.l    $01000000, 0, 0, 3
                 dc.l    0, 0, 0, 0, 0, $FF380000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_17_EnemyFormationMember:                                      ; XREF: $003120
-                dc.l    0, $395C0000, $02000000, 0, 0, 3
+                dc.w    $0000
+                dc.l    Obj_EnemyFormationMember
+                dc.w    $0000
+                dc.l    $02000000, 0, 0, 3
                 dc.l    0, 0, 0, 0, 0, $FF880000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_18_EnemyFormationMember:                                      ; XREF: $003124
-                dc.l    0, $395C0000, $03000000, 0, 0, 3
+                dc.w    $0000
+                dc.l    Obj_EnemyFormationMember
+                dc.w    $0000
+                dc.l    $03000000, 0, 0, 3
                 dc.l    0, 0, 0, 0, 0, $FFD80000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_19_EnemyFormationMember:                                      ; XREF: $003128
-                dc.l    0, $395C0000, $04000000, 0, 0, 3
+                dc.w    $0000
+                dc.l    Obj_EnemyFormationMember
+                dc.w    $0000
+                dc.l    $04000000, 0, 0, 3
                 dc.l    0, 0, 0, 0, 0, $00280000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_20_EnemyFormationMember:                                      ; XREF: $00312C
-                dc.l    0, $395C0000, $05000000, 0, 0, 3
+                dc.w    $0000
+                dc.l    Obj_EnemyFormationMember
+                dc.w    $0000
+                dc.l    $05000000, 0, 0, 3
                 dc.l    0, 0, 0, 0, 0, $FF880000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_21_EnemyFormationMember:                                      ; XREF: $003130
-                dc.l    0, $395C0000, $06000000, 0, 0, 3
+                dc.w    $0000
+                dc.l    Obj_EnemyFormationMember
+                dc.w    $0000
+                dc.l    $06000000, 0, 0, 3
                 dc.l    0, 0, 0, 0, 0, $00C80000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_22_EnemyFormationMember:                                      ; XREF: $003134
-                dc.l    0, $395C0000, $07000000, 0, 0, 3
+                dc.w    $0000
+                dc.l    Obj_EnemyFormationMember
+                dc.w    $0000
+                dc.l    $07000000, 0, 0, 3
                 dc.l    0, 0, 0, 0, 0, $01180000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_23_GroundShadow:                                      ; XREF: $003138
-                dc.l    $10000000, $45500000, 0, 0, 0, 1
+                dc.w    $1000
+                dc.l    Obj_GroundShadow
+                dc.w    $0000
+                dc.l    0, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $FEE80000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_24_GroundShadow:                                      ; XREF: $00313C
-                dc.l    $10000000, $45500000, $01000000, 0, 0, 1
+                dc.w    $1000
+                dc.l    Obj_GroundShadow
+                dc.w    $0000
+                dc.l    $01000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $FF380000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_25_GroundShadow:                                      ; XREF: $003140
-                dc.l    $10000000, $45500000, $02000000, 0, 0, 1
+                dc.w    $1000
+                dc.l    Obj_GroundShadow
+                dc.w    $0000
+                dc.l    $02000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $FF880000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_26_GroundShadow:                                      ; XREF: $003144
-                dc.l    $10000000, $45500000, $03000000, 0, 0, 1
+                dc.w    $1000
+                dc.l    Obj_GroundShadow
+                dc.w    $0000
+                dc.l    $03000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $FFD80000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_27_GroundShadow:                                      ; XREF: $003148
-                dc.l    $10000000, $45500000, $04000000, 0, 0, 1
+                dc.w    $1000
+                dc.l    Obj_GroundShadow
+                dc.w    $0000
+                dc.l    $04000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $00280000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_28_GroundShadow:                                      ; XREF: $00314C
-                dc.l    $10000000, $45500000, $05000000, 0, 0, 1
+                dc.w    $1000
+                dc.l    Obj_GroundShadow
+                dc.w    $0000
+                dc.l    $05000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $00780000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_29_GroundShadow:                                      ; XREF: $003150
-                dc.l    $10000000, $45500000, $06000000, 0, 0, 1
+                dc.w    $1000
+                dc.l    Obj_GroundShadow
+                dc.w    $0000
+                dc.l    $06000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $00C80000
                 dc.l    0, $00A00000, 0, 0
 
 ObjTpl_Game_30_GroundShadow:                                      ; XREF: $003154
-                dc.l    $10000000, $45500000, $07000000, 0, 0, 1
+                dc.w    $1000
+                dc.l    Obj_GroundShadow
+                dc.w    $0000
+                dc.l    $07000000, 0, 0, 1
                 dc.l    0, 0, 0, 0, 0, $01180000
                 dc.l    0, $00A00000, 0, 0
 
