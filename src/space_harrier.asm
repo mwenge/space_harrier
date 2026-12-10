@@ -1293,28 +1293,34 @@ Tbl_CoinageMultiplierPtrs:
 ; =============================================================================
 ; SUBROUTINE / HANDLER: Increment_GameTimeCounter ($001514)
 ; Description: Increments 60Hz frame divider and 32-bit total game time counter at $040000
+; Called once every frame, so at 60 frames a second should increment the counters once every
+; 60 frames.
 ; XREF: $0012A0 (call)
 ; =============================================================================
 Increment_GameTimeCounter:
-                lea     ($40000).l,a0                   ; Bookkeeping: Total game time counter (32-bit)
-                move.w  #$3D,d0
-                addq.w  #1,4(a0)
-                cmp.w   4(a0),d0
-                bcc.w   Increment_GameTimeCounter_Skip
-                move.w  #0,4(a0)
-                addq.l  #1,(a0)
 
-Increment_GameTimeCounter_Skip:                                      ; XREF: $001526
+Increment_Total_Game_Time:
+                lea     ($40000).l,a0                   ; Bookkeeping: Total game time counter in seconds (32-bit)
+                move.w  #59,d0                          ; Set d0 to the target number of frames (60).
+                addq.w  #1,4(a0)                        ; Increment the frame counter (40004-40005). 
+                cmp.w   4(a0),d0                        ; Has it reached 60 yet?
+                bcc.w   Increment_Current_Game_Time     ; Skip if we haven't reached 60 yet.
+                ; We've reached 60 frames so increment the total game time 'second' counter.
+                move.w  #0,4(a0)                        ; Reset the frame counter.
+                addq.l  #1,(a0)                         ; Increment the total game time 'second' counter (40000 - 40003)
+
+Increment_Current_Game_Time:
                 tst.w   ($4040A).l                      ; Motor warm-up required flag
                 beq.w   Increment_GameTimeCounter_Return
-                lea     ($40020).l,a0                   ; Current player score (BCD, 32-bit)
-                addq.w  #1,4(a0)
-                cmp.w   4(a0),d0
+                lea     ($40020).l,a0                   ; Bookkeeping: Current Game time counter in seconds.
+                addq.w  #1,4(a0)                        ; Increment the frame counter (40024-40025).
+                cmp.w   4(a0),d0                        ; Has it reached 60 yet?
                 bcc.w   Increment_GameTimeCounter_Return
-                move.w  #0,4(a0)
-                addq.l  #1,(a0)
+                ; We've reached 60 frames so increment the current game time 'second' counter.
+                move.w  #0,4(a0)                        ; Reset the frame counter.
+                addq.l  #1,(a0)                         ; Increment the current game time 'second' counter (40020 - 40023)
 
-Increment_GameTimeCounter_Return:                                      ; XREF: $001538, $00154A
+Increment_GameTimeCounter_Return:
                 rts
 ; -----------------------------------------------------------------------------
 
